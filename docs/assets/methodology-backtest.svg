@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <style>
+      .cn{font-family:'Noto Sans SC','Microsoft YaHei','PingFang SC',Arial,sans-serif}
+      .title{font-size:25px;font-weight:700;fill:#092330}.h1{font-size:17px;font-weight:700;fill:#092330}
+      .h2{font-size:14px;font-weight:700;fill:#092330}.body{font-size:11px;font-weight:400;fill:#5D717D}
+      .small{font-size:10px;font-weight:400;fill:#889AA5}.label{font-size:10px;font-weight:600}
+      .white{fill:#fff}.teal{fill:#12AB9B}.blue{fill:#3D7FFF}.orange{fill:#F59B23}.green{fill:#2F9E6B}.navy{fill:#0C3849}
+    </style>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0B3245" flood-opacity="0.055"/>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#9CB0BA"/>
+    </marker>
+    <marker id="arrowTeal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#12AB9B"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="900" fill="#F4F8FA"/>
+
+  <!-- Header -->
+  <rect x="28" y="28" width="44" height="44" rx="12" fill="#0C3849"/>
+  <path d="M50 38 L54 48 L64 52 L54 56 L50 66 L46 56 L36 52 L46 48 Z" fill="#fff"/>
+  <text x="88" y="45" class="cn label teal" font-size="14">CitySpark 城市先机雷达</text>
+  <rect x="260" y="31" width="118" height="23" rx="12" fill="#E9F1FF"/>
+  <text x="319" y="47" text-anchor="middle" class="cn label blue">方法与验证设计</text>
+  <text x="88" y="78" class="cn title">方法依据与历史回测框架</text>
+  <rect x="1123" y="34" width="119" height="31" rx="16" fill="#FFF4DF"/>
+  <text x="1182" y="54" text-anchor="middle" class="cn label" fill="#A7610E">真实回测待接入</text>
+  <rect x="1252" y="34" width="160" height="31" rx="9" fill="#0C3849"/>
+  <text x="1332" y="54" text-anchor="middle" class="cn label white">PoC 方法可信度说明</text>
+
+  <!-- Claim banner -->
+  <rect x="28" y="108" width="1384" height="106" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="48" y="136" class="cn h2">我们不把“内容变多”直接等同于“城市将爆火”</text>
+  <text x="48" y="158" class="cn body">CitySpark以跨平台弱信号预测未来真实需求，并用城市承载约束过滤短期营销热度和不可持续增长。</text>
+  <rect x="48" y="174" width="245" height="26" rx="9" fill="#E6F8F5"/>
+  <text x="170" y="191" text-anchor="middle" class="cn label teal">预测对象：未来30—60天需求增长</text>
+  <rect x="303" y="174" width="245" height="26" rx="9" fill="#E9F1FF"/>
+  <text x="425" y="191" text-anchor="middle" class="cn label blue">结果标签：预订 / 到访 / 客流增长</text>
+
+  <line x1="582" y1="130" x2="582" y2="194" stroke="#E7EEF2"/>
+  <text x="610" y="138" class="cn small">方法优势假设</text>
+  <g class="cn label">
+    <rect x="610" y="151" width="158" height="32" rx="9" fill="#E6F8F5"/><text x="689" y="171" text-anchor="middle" fill="#12AB9B">多平台信号互证</text>
+    <rect x="778" y="151" width="158" height="32" rx="9" fill="#E9F1FF"/><text x="857" y="171" text-anchor="middle" fill="#3D7FFF">文本 + 视觉 + 行为</text>
+    <rect x="946" y="151" width="158" height="32" rx="9" fill="#FFF4DF"/><text x="1025" y="171" text-anchor="middle" fill="#C27712">时间外滚动验证</text>
+    <rect x="1114" y="151" width="158" height="32" rx="9" fill="#EAF7F0"/><text x="1193" y="171" text-anchor="middle" fill="#2F9E6B">承载约束与解释</text>
+  </g>
+  <text x="610" y="198" class="cn small">这些是“为何可能更稳健”的设计依据；是否更准确必须由历史回测结果证明。</text>
+
+  <!-- Left: published evidence -->
+  <rect x="28" y="232" width="412" height="490" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="48" y="260" class="cn h1">01｜已发表研究提供方法依据</text>
+  <rect x="348" y="246" width="72" height="25" rx="13" fill="#E6F8F5"/>
+  <text x="384" y="262" text-anchor="middle" class="cn label teal">外部证据</text>
+  <text x="48" y="285" class="cn small">Li、Lin与Xiao（2022）｜悉尼旅游需求预测案例</text>
+
+  <!-- research method chain -->
+  <rect x="48" y="304" width="372" height="84" rx="10" fill="#F8FBFC"/>
+  <g class="cn label">
+    <rect x="60" y="326" width="72" height="38" rx="9" fill="#E6F8F5"/><text x="96" y="342" text-anchor="middle" fill="#12AB9B">Twitter</text><text x="96" y="357" text-anchor="middle" class="small">10万条</text>
+    <path d="M138 345 L155 345" stroke="#9CB0BA" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="162" y="326" width="72" height="38" rx="9" fill="#E9F1FF"/><text x="198" y="342" text-anchor="middle" fill="#3D7FFF">LDA主题</text><text x="198" y="357" text-anchor="middle" class="small">23类</text>
+    <path d="M240 345 L257 345" stroke="#9CB0BA" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="264" y="326" width="72" height="38" rx="9" fill="#FFF4DF"/><text x="300" y="342" text-anchor="middle" fill="#C27712">主题情绪</text><text x="300" y="357" text-anchor="middle" class="small">年度特征</text>
+    <path d="M342 345 L359 345" stroke="#9CB0BA" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="366" y="326" width="42" height="38" rx="9" fill="#0C3849"/><text x="387" y="342" text-anchor="middle" fill="#fff">XGB</text><text x="387" y="357" text-anchor="middle" class="small" fill="#C7E4E7">预测</text>
+  </g>
+
+  <text x="48" y="416" class="cn label navy">论文Table 3：旅游到访量预测误差 MAPE</text>
+  <text x="401" y="416" text-anchor="end" class="cn small">越低越好</text>
+  <g class="cn small">
+    <text x="48" y="449">XGBoost</text><rect x="132" y="437" width="241" height="16" rx="8" fill="#EDF2F4"/><rect x="132" y="437" width="95" height="16" rx="8" fill="#12AB9B"/><text x="383" y="449" text-anchor="end" class="label teal">3.93%</text>
+    <text x="48" y="480">SVR 线性</text><rect x="132" y="468" width="241" height="16" rx="8" fill="#EDF2F4"/><rect x="132" y="468" width="188" height="16" rx="8" fill="#8FA4AE"/><text x="383" y="480" text-anchor="end" class="label" fill="#5D717D">7.82%</text>
+    <text x="48" y="511">SVR RBF</text><rect x="132" y="499" width="241" height="16" rx="8" fill="#EDF2F4"/><rect x="132" y="499" width="190" height="16" rx="8" fill="#8FA4AE"/><text x="383" y="511" text-anchor="end" class="label" fill="#5D717D">7.87%</text>
+    <text x="48" y="542">随机森林</text><rect x="132" y="530" width="241" height="16" rx="8" fill="#EDF2F4"/><rect x="132" y="530" width="191" height="16" rx="8" fill="#8FA4AE"/><text x="383" y="542" text-anchor="end" class="label" fill="#5D717D">7.92%</text>
+    <text x="48" y="573">线性回归</text><rect x="132" y="561" width="241" height="16" rx="8" fill="#EDF2F4"/><rect x="132" y="561" width="235" height="16" rx="8" fill="#8FA4AE"/><text x="383" y="573" text-anchor="end" class="label" fill="#5D717D">9.75%</text>
+  </g>
+  <rect x="48" y="600" width="372" height="55" rx="10" fill="#E6F8F5"/>
+  <text x="64" y="622" class="cn h2 teal">结论：社交媒体语义特征具有需求预测价值</text>
+  <text x="64" y="642" class="cn body">该案例中XGBoost误差低于四种基准模型。</text>
+  <rect x="48" y="666" width="372" height="38" rx="9" fill="#FFF8EA"/>
+  <text x="64" y="683" class="cn small" fill="#A7610E">注意：这是悉尼单城市、单平台论文结果，</text>
+  <text x="64" y="697" class="cn small" fill="#A7610E">不是CitySpark实测准确率，也不能直接外推到建水。</text>
+
+  <!-- Center: CitySpark extension -->
+  <rect x="456" y="232" width="506" height="490" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="476" y="260" class="cn h1">02｜CitySpark：从单一热度到四维弱信号</text>
+  <rect x="858" y="246" width="84" height="25" rx="13" fill="#E9F1FF"/>
+  <text x="900" y="262" text-anchor="middle" class="cn label blue">方法扩展</text>
+  <text x="476" y="285" class="cn small">同一城市、同一时间窗口内，四类信号形成可回测特征向量。</text>
+
+  <g class="cn">
+    <rect x="476" y="306" width="222" height="82" rx="11" fill="#E6F8F5"/>
+    <rect x="490" y="320" width="30" height="30" rx="8" fill="#12AB9B"/><text x="505" y="340" text-anchor="middle" class="label white">D1</text>
+    <text x="532" y="329" class="h2">内容语义</text><text x="532" y="347" class="small">叙事、情绪、旅行意图</text>
+    <text x="490" y="374" class="label teal">回答：城市正在被怎样讲述？</text>
+
+    <rect x="714" y="306" width="228" height="82" rx="11" fill="#FFF4DF"/>
+    <rect x="728" y="320" width="30" height="30" rx="8" fill="#F59B23"/><text x="743" y="340" text-anchor="middle" class="label white">D2</text>
+    <text x="770" y="329" class="h2">视觉传播</text><text x="770" y="347" class="small">符号、复现率、视觉饱和</text>
+    <text x="728" y="374" class="label orange">回答：哪些符号正在被复制？</text>
+
+    <rect x="476" y="400" width="222" height="82" rx="11" fill="#E9F1FF"/>
+    <rect x="490" y="414" width="30" height="30" rx="8" fill="#3D7FFF"/><text x="505" y="434" text-anchor="middle" class="label white">D3</text>
+    <text x="532" y="423" class="h2">行为意图</text><text x="532" y="441" class="small">搜索、查价、预订转化</text>
+    <text x="490" y="468" class="label blue">回答：兴趣是否转为出行？</text>
+
+    <rect x="714" y="400" width="228" height="82" rx="11" fill="#EAF7F0"/>
+    <rect x="728" y="414" width="30" height="30" rx="8" fill="#2F9E6B"/><text x="743" y="434" text-anchor="middle" class="label white">D4</text>
+    <text x="770" y="423" class="h2">城市承载</text><text x="770" y="441" class="small">住宿、交通、容量、价格</text>
+    <text x="728" y="468" class="label green">回答：增长能否被承接？</text>
+  </g>
+
+  <!-- model relationship -->
+  <rect x="476" y="500" width="466" height="104" rx="12" fill="#0C3849"/>
+  <text x="492" y="524" class="cn label" fill="#C7E4E7">时间 t 的输入特征</text>
+  <text x="492" y="550" class="cn h1 white">X(t) = 内容 + 视觉 + 行为 + 承载</text>
+  <path d="M690 565 L741 565" stroke="#12AB9B" stroke-width="3" marker-end="url(#arrowTeal)"/>
+  <text x="492" y="584" class="cn small" fill="#BFDDE1">过去8—12周，只使用预测时点前的数据</text>
+  <text x="759" y="524" class="cn label" fill="#C7E4E7">未来结果标签</text>
+  <text x="759" y="550" class="cn h1 white">Y(t+30/60)</text>
+  <text x="759" y="574" class="cn small" fill="#BFDDE1">预订 / 到访 / 客流增长</text>
+  <text x="759" y="590" class="cn small" fill="#BFDDE1">独立于社交媒体热度</text>
+
+  <text x="476" y="634" class="cn label navy">为什么比“帖子数量榜”更稳健？</text>
+  <g class="cn body">
+    <circle cx="483" cy="657" r="4" fill="#12AB9B"/><text x="495" y="661">跨平台互证，降低单一平台营销和人群偏差</text>
+    <circle cx="483" cy="682" r="4" fill="#3D7FFF"/><text x="495" y="686">识别“种草—计划—预订”的真实意图迁移</text>
+    <circle cx="723" cy="657" r="4" fill="#F59B23"/><text x="735" y="661">承载约束过滤不可持续的虚假繁荣</text>
+    <circle cx="723" cy="682" r="4" fill="#2F9E6B"/><text x="735" y="686">每个结论保留来源、时间与证据链</text>
+  </g>
+
+  <!-- Right: historical backtest -->
+  <rect x="978" y="232" width="434" height="490" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="998" y="260" class="cn h1">03｜历史滚动回测协议</text>
+  <rect x="1315" y="246" width="77" height="25" rx="13" fill="#FFF4DF"/>
+  <text x="1353" y="262" text-anchor="middle" class="cn label orange">待授权数据</text>
+  <text x="998" y="285" class="cn small">严格按时间顺序验证，禁止模型看到预测时点之后的信息。</text>
+
+  <!-- rolling windows -->
+  <rect x="998" y="304" width="394" height="135" rx="11" fill="#F8FBFC"/>
+  <text x="1014" y="328" class="cn label navy">滚动窗口｜Walk-forward Validation</text>
+  <line x1="1027" y1="367" x2="1359" y2="367" stroke="#B6C8D1" stroke-width="2"/>
+  <g class="cn">
+    <circle cx="1044" cy="367" r="10" fill="#0C3849"/><text x="1044" y="371" text-anchor="middle" class="label white">1</text>
+    <text x="1044" y="348" text-anchor="middle" class="small">冻结 t</text><text x="1044" y="396" text-anchor="middle" class="small">历史数据</text>
+    <circle cx="1141" cy="367" r="10" fill="#12AB9B"/><text x="1141" y="371" text-anchor="middle" class="label white">2</text>
+    <text x="1141" y="348" text-anchor="middle" class="small">提取特征</text><text x="1141" y="396" text-anchor="middle" class="small">过去8—12周</text>
+    <circle cx="1238" cy="367" r="10" fill="#3D7FFF"/><text x="1238" y="371" text-anchor="middle" class="label white">3</text>
+    <text x="1238" y="348" text-anchor="middle" class="small">预测未来</text><text x="1238" y="396" text-anchor="middle" class="small">30—60天</text>
+    <circle cx="1335" cy="367" r="10" fill="#F59B23"/><text x="1335" y="371" text-anchor="middle" class="label white">4</text>
+    <text x="1335" y="348" text-anchor="middle" class="small">核对真实值</text><text x="1335" y="396" text-anchor="middle" class="small">窗口前移</text>
+  </g>
+  <rect x="1014" y="407" width="362" height="20" rx="7" fill="#E6F8F5"/>
+  <text x="1195" y="421" text-anchor="middle" class="cn label teal">每个预测时点只使用当时已经存在的数据</text>
+
+  <text x="998" y="469" class="cn label navy">必须比较的基准与消融模型</text>
+  <g class="cn small">
+    <rect x="998" y="482" width="120" height="31" rx="9" fill="#F4F8FA"/><text x="1058" y="502" text-anchor="middle">帖子数量趋势</text>
+    <rect x="1127" y="482" width="120" height="31" rx="9" fill="#F4F8FA"/><text x="1187" y="502" text-anchor="middle">单平台模型</text>
+    <rect x="1256" y="482" width="120" height="31" rx="9" fill="#F4F8FA"/><text x="1316" y="502" text-anchor="middle">仅文本模型</text>
+    <rect x="998" y="522" width="120" height="31" rx="9" fill="#E9F1FF"/><text x="1058" y="542" text-anchor="middle" fill="#3D7FFF">传统时间序列</text>
+    <rect x="1127" y="522" width="120" height="31" rx="9" fill="#FFF4DF"/><text x="1187" y="542" text-anchor="middle" fill="#C27712">移除视觉特征</text>
+    <rect x="1256" y="522" width="120" height="31" rx="9" fill="#E6F8F5"/><text x="1316" y="542" text-anchor="middle" fill="#12AB9B">完整四维模型</text>
+  </g>
+
+  <text x="998" y="585" class="cn label navy">验证指标：不只看一个“准确率”</text>
+  <g class="cn">
+    <rect x="998" y="598" width="92" height="64" rx="10" fill="#E6F8F5"/><text x="1044" y="620" text-anchor="middle" class="label teal">排名命中</text><text x="1044" y="644" text-anchor="middle" class="h2 teal">Hit@K</text>
+    <rect x="1099" y="598" width="92" height="64" rx="10" fill="#E9F1FF"/><text x="1145" y="620" text-anchor="middle" class="label blue">爆火识别</text><text x="1145" y="644" text-anchor="middle" class="h2 blue">F1 / AUC</text>
+    <rect x="1200" y="598" width="92" height="64" rx="10" fill="#FFF4DF"/><text x="1246" y="620" text-anchor="middle" class="label orange">需求误差</text><text x="1246" y="644" text-anchor="middle" class="h2 orange">MAPE</text>
+    <rect x="1301" y="598" width="91" height="64" rx="10" fill="#EAF7F0"/><text x="1346" y="620" text-anchor="middle" class="label green">提前发现</text><text x="1346" y="644" text-anchor="middle" class="h2 green">Lead Days</text>
+  </g>
+  <rect x="998" y="678" width="394" height="26" rx="8" fill="#FFF8EA"/>
+  <text x="1195" y="695" text-anchor="middle" class="cn label" fill="#A7610E">完整模型持续优于基准，才能声称方法更准确</text>
+
+  <!-- Bottom evidence boundary -->
+  <rect x="28" y="740" width="1384" height="136" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="48" y="768" class="cn h2">证据边界｜把“已证明、已实现、待验证”分开呈现</text>
+  <text x="48" y="788" class="cn small">可信不是给出一个漂亮准确率，而是明确每一项结论的证据等级。</text>
+  <g class="cn">
+    <rect x="402" y="758" width="278" height="89" rx="11" fill="#E6F8F5"/>
+    <rect x="418" y="774" width="60" height="23" rx="12" fill="#12AB9B"/><text x="448" y="790" text-anchor="middle" class="label white">已证明</text>
+    <text x="490" y="790" class="h2">学术方法可行性</text>
+    <text x="418" y="816" class="body">论文案例证明社交媒体主题与情绪</text><text x="418" y="834" class="body">可用于旅游需求预测，并可比较模型误差。</text>
+
+    <rect x="692" y="758" width="278" height="89" rx="11" fill="#E9F1FF"/>
+    <rect x="708" y="774" width="60" height="23" rx="12" fill="#3D7FFF"/><text x="738" y="790" text-anchor="middle" class="label white">已实现</text>
+    <text x="780" y="790" class="h2">CitySpark PoC链路</text>
+    <text x="708" y="816" class="body">四维数据、四个Agent、决策输出、</text><text x="708" y="834" class="body">策略生成与反馈闭环均已形成概念原型。</text>
+
+    <rect x="982" y="758" width="410" height="89" rx="11" fill="#FFF4DF"/>
+    <rect x="998" y="774" width="60" height="23" rx="12" fill="#F59B23"/><text x="1028" y="790" text-anchor="middle" class="label white">待验证</text>
+    <text x="1070" y="790" class="h2">CitySpark真实预测准确度</text>
+    <text x="998" y="816" class="body">需接入授权的历史预订/到访数据，完成跨城市滚动回测、</text>
+    <text x="998" y="834" class="body">基准对照与消融实验后，才能发布准确率与领先天数。</text>
+  </g>
+  <text x="28" y="895" class="cn small">文献依据：Li Y, Lin Z, Xiao S. Journal of Digital Economy, 2022, 1: 32—43, DOI:10.1016/j.jdec.2022.08.006。MAPE数据据Table 3重新绘制，CC BY 4.0。</text>
+</svg>

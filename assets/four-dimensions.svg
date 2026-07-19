@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <style>
+      .cn{font-family:'Noto Sans SC','Microsoft YaHei','PingFang SC',Arial,sans-serif}
+      .title{font-size:26px;font-weight:700;fill:#092330}.h1{font-size:17px;font-weight:700;fill:#092330}
+      .h2{font-size:14px;font-weight:700;fill:#092330}.body{font-size:11px;font-weight:400;fill:#5D717D}
+      .small{font-size:10px;font-weight:400;fill:#889AA5}.label{font-size:10px;font-weight:600}
+      .white{fill:#fff}.teal{fill:#12AB9B}.blue{fill:#3D7FFF}.orange{fill:#F59B23}.green{fill:#2F9E6B}
+    </style>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0B3245" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#9CB0BA"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="900" fill="#F4F8FA"/>
+
+  <!-- Header -->
+  <rect x="28" y="28" width="44" height="44" rx="12" fill="#0C3849"/>
+  <path d="M50 38 L54 48 L64 52 L54 56 L50 66 L46 56 L36 52 L46 48 Z" fill="#fff"/>
+  <text x="88" y="45" class="cn label teal" font-size="14">CitySpark 城市先机雷达</text>
+  <rect x="260" y="31" width="112" height="23" rx="12" fill="#E9F1FF"/>
+  <text x="316" y="47" text-anchor="middle" class="cn label blue">数据逻辑架构</text>
+  <text x="88" y="78" class="cn title">四维数据体系逻辑图</text>
+  <rect x="1189" y="35" width="108" height="30" rx="15" fill="#FFF4DF"/>
+  <text x="1243" y="55" text-anchor="middle" class="cn label" fill="#A7610E">PoC 概念演示</text>
+  <text x="1312" y="48" class="cn small">预测 × 承载</text>
+  <text x="1312" y="64" class="cn small">统一数据口径</text>
+
+  <!-- Source pool -->
+  <rect x="28" y="112" width="1384" height="94" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <rect x="46" y="130" width="30" height="30" rx="8" fill="#0C3849"/>
+  <text x="61" y="150" text-anchor="middle" class="cn label white">01</text>
+  <text x="88" y="143" class="cn h2">多源城市观测池</text>
+  <text x="88" y="160" class="cn small">授权 API、公开样本与人工核验共同形成统一的“城市 × 时间窗口”观测单元</text>
+  <g class="cn label">
+    <rect x="390" y="132" width="144" height="34" rx="17" fill="#E6F8F5"/><text x="462" y="153" text-anchor="middle" fill="#12AB9B">小红书 / 抖音内容</text>
+    <rect x="544" y="132" width="128" height="34" rx="17" fill="#E6F8F5"/><text x="608" y="153" text-anchor="middle" fill="#12AB9B">大众点评口碑</text>
+    <rect x="682" y="132" width="146" height="34" rx="17" fill="#E9F1FF"/><text x="755" y="153" text-anchor="middle" fill="#3D7FFF">搜索 / 收藏 / 预订</text>
+    <rect x="838" y="132" width="134" height="34" rx="17" fill="#E9F1FF"/><text x="905" y="153" text-anchor="middle" fill="#3D7FFF">住宿供给与价格</text>
+    <rect x="982" y="132" width="140" height="34" rx="17" fill="#EAF7F0"/><text x="1052" y="153" text-anchor="middle" fill="#2F9E6B">交通 / 天气 / 节假日</text>
+    <rect x="1132" y="132" width="138" height="34" rx="17" fill="#FFF4DF"/><text x="1201" y="153" text-anchor="middle" fill="#C27712">人工核验与回测标签</text>
+  </g>
+  <text x="390" y="187" class="cn small">数据治理：去重｜脱敏｜城市实体对齐｜时间窗口标准化｜缺失值与可信度标记</text>
+
+  <!-- connectors source to dimensions -->
+  <g fill="none" stroke="#A9BBC4" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M720 206 L720 224 L188 224 L188 242"/>
+    <path d="M720 224 L536 224 L536 242"/>
+    <path d="M720 224 L884 224 L884 242"/>
+    <path d="M720 224 L1232 224 L1232 242"/>
+  </g>
+
+  <!-- Four dimension cards -->
+  <!-- D1 -->
+  <rect x="28" y="242" width="320" height="322" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <rect x="28" y="242" width="320" height="8" rx="4" fill="#12AB9B"/>
+  <rect x="46" y="266" width="38" height="38" rx="10" fill="#E6F8F5"/>
+  <text x="65" y="290" text-anchor="middle" class="cn h2 teal">D1</text>
+  <text x="96" y="281" class="cn h1">内容语义维</text>
+  <text x="96" y="300" class="cn body">回答：城市正在被怎样讲述？</text>
+  <line x1="46" y1="320" x2="330" y2="320" stroke="#E7EEF2"/>
+  <text x="46" y="344" class="cn label teal">原始信号</text>
+  <text x="46" y="366" class="cn body">帖子正文｜标题｜评论｜话题标签｜发布时间</text>
+  <text x="46" y="397" class="cn label teal">AI 提取</text>
+  <text x="46" y="419" class="cn body">主题聚类｜情绪｜新叙事｜旅行意图｜人群画像</text>
+  <text x="46" y="450" class="cn label teal">核心指标</text>
+  <g class="cn small">
+    <rect x="46" y="465" width="119" height="26" rx="8" fill="#E6F8F5"/><text x="105" y="482" text-anchor="middle">叙事增速</text>
+    <rect x="173" y="465" width="119" height="26" rx="8" fill="#E6F8F5"/><text x="232" y="482" text-anchor="middle">意图强度</text>
+    <rect x="46" y="499" width="119" height="26" rx="8" fill="#E6F8F5"/><text x="105" y="516" text-anchor="middle">主题新颖度</text>
+    <rect x="173" y="499" width="119" height="26" rx="8" fill="#E6F8F5"/><text x="232" y="516" text-anchor="middle">口碑一致性</text>
+  </g>
+  <text x="46" y="548" class="cn small">输出：城市叙事向量 + 文本弱信号分</text>
+
+  <!-- D2 -->
+  <rect x="376" y="242" width="320" height="322" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <rect x="376" y="242" width="320" height="8" rx="4" fill="#F59B23"/>
+  <rect x="394" y="266" width="38" height="38" rx="10" fill="#FFF4DF"/>
+  <text x="413" y="290" text-anchor="middle" class="cn h2 orange">D2</text>
+  <text x="444" y="281" class="cn h1">视觉传播维</text>
+  <text x="444" y="300" class="cn body">回答：什么视觉符号正在被复制？</text>
+  <line x1="394" y1="320" x2="678" y2="320" stroke="#E7EEF2"/>
+  <text x="394" y="344" class="cn label orange">原始信号</text>
+  <text x="394" y="366" class="cn body">封面图｜街景｜建筑｜食物｜活动与人物场景</text>
+  <text x="394" y="397" class="cn label orange">AI 提取</text>
+  <text x="394" y="419" class="cn body">场景识别｜视觉符号｜构图｜相似度｜模仿链路</text>
+  <text x="394" y="450" class="cn label orange">核心指标</text>
+  <g class="cn small">
+    <rect x="394" y="465" width="119" height="26" rx="8" fill="#FFF4DF"/><text x="453" y="482" text-anchor="middle">视觉独特性</text>
+    <rect x="521" y="465" width="119" height="26" rx="8" fill="#FFF4DF"/><text x="580" y="482" text-anchor="middle">符号复现率</text>
+    <rect x="394" y="499" width="119" height="26" rx="8" fill="#FFF4DF"/><text x="453" y="516" text-anchor="middle">模仿传播度</text>
+    <rect x="521" y="499" width="119" height="26" rx="8" fill="#FFF4DF"/><text x="580" y="516" text-anchor="middle">视觉饱和度</text>
+  </g>
+  <text x="394" y="548" class="cn small">输出：城市视觉基因 + 可复制传播分</text>
+
+  <!-- D3 -->
+  <rect x="724" y="242" width="320" height="322" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <rect x="724" y="242" width="320" height="8" rx="4" fill="#3D7FFF"/>
+  <rect x="742" y="266" width="38" height="38" rx="10" fill="#E9F1FF"/>
+  <text x="761" y="290" text-anchor="middle" class="cn h2 blue">D3</text>
+  <text x="792" y="281" class="cn h1">行为意图维</text>
+  <text x="792" y="300" class="cn body">回答：兴趣是否正在转成真实出行？</text>
+  <line x1="742" y1="320" x2="1026" y2="320" stroke="#E7EEF2"/>
+  <text x="742" y="344" class="cn label blue">原始信号</text>
+  <text x="742" y="366" class="cn body">搜索｜收藏｜问路线｜查酒店｜预订｜轨迹热度</text>
+  <text x="742" y="397" class="cn label blue">AI 提取</text>
+  <text x="742" y="419" class="cn body">漏斗阶段｜转化路径｜提前期｜客群与出发地</text>
+  <text x="742" y="450" class="cn label blue">核心指标</text>
+  <g class="cn small">
+    <rect x="742" y="465" width="119" height="26" rx="8" fill="#E9F1FF"/><text x="801" y="482" text-anchor="middle">搜索增速</text>
+    <rect x="869" y="465" width="119" height="26" rx="8" fill="#E9F1FF"/><text x="928" y="482" text-anchor="middle">收藏转化率</text>
+    <rect x="742" y="499" width="119" height="26" rx="8" fill="#E9F1FF"/><text x="801" y="516" text-anchor="middle">预订提前期</text>
+    <rect x="869" y="499" width="119" height="26" rx="8" fill="#E9F1FF"/><text x="928" y="516" text-anchor="middle">跨城意图强度</text>
+  </g>
+  <text x="742" y="548" class="cn small">输出：出行意图漏斗 + 行为热度分</text>
+
+  <!-- D4 -->
+  <rect x="1072" y="242" width="340" height="322" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <rect x="1072" y="242" width="340" height="8" rx="4" fill="#2F9E6B"/>
+  <rect x="1090" y="266" width="38" height="38" rx="10" fill="#EAF7F0"/>
+  <text x="1109" y="290" text-anchor="middle" class="cn h2 green">D4</text>
+  <text x="1140" y="281" class="cn h1">城市承载维</text>
+  <text x="1140" y="300" class="cn body">回答：增长能否被城市安全承接？</text>
+  <line x1="1090" y1="320" x2="1394" y2="320" stroke="#E7EEF2"/>
+  <text x="1090" y="344" class="cn label green">原始信号</text>
+  <text x="1090" y="366" class="cn body">住宿｜价格｜交通｜公共空间｜服务与拥挤评价</text>
+  <text x="1090" y="397" class="cn label green">AI 提取</text>
+  <text x="1090" y="419" class="cn body">供给弹性｜瓶颈识别｜空间分流｜过载窗口</text>
+  <text x="1090" y="450" class="cn label green">核心指标</text>
+  <g class="cn small">
+    <rect x="1090" y="465" width="127" height="26" rx="8" fill="#EAF7F0"/><text x="1153" y="482" text-anchor="middle">住宿供给弹性</text>
+    <rect x="1225" y="465" width="127" height="26" rx="8" fill="#EAF7F0"/><text x="1288" y="482" text-anchor="middle">交通可达性</text>
+    <rect x="1090" y="499" width="127" height="26" rx="8" fill="#EAF7F0"/><text x="1153" y="516" text-anchor="middle">公共空间容量</text>
+    <rect x="1225" y="499" width="127" height="26" rx="8" fill="#EAF7F0"/><text x="1288" y="516" text-anchor="middle">价格波动风险</text>
+  </g>
+  <text x="1090" y="548" class="cn small">输出：承载力向量 + 过载风险分</text>
+
+  <!-- arrows down -->
+  <g fill="none" stroke="#A9BBC4" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M188 564 L188 599 L400 599 L400 620"/>
+    <path d="M536 564 L536 599 L570 599 L570 620"/>
+    <path d="M884 564 L884 599 L870 599 L870 620"/>
+    <path d="M1242 564 L1242 599 L1040 599 L1040 620"/>
+  </g>
+
+  <!-- Fusion layer -->
+  <rect x="140" y="620" width="1160" height="126" rx="16" fill="#0C3849"/>
+  <rect x="158" y="640" width="38" height="38" rx="10" fill="#12AB9B"/>
+  <text x="177" y="664" text-anchor="middle" class="cn h2 white">02</text>
+  <text x="210" y="652" class="cn h1 white">城市 × 时间窗口｜多模态特征仓与交叉验证层</text>
+  <text x="210" y="674" class="cn body" fill="#C6E4E7">将四维数据统一为可回测的特征向量；每一个预测结论必须同时携带来源、时间、可信度和证据链</text>
+  <g class="cn label">
+    <rect x="158" y="697" width="240" height="32" rx="9" fill="#135266"/><text x="278" y="717" text-anchor="middle" fill="#DDF7F3">内容 × 视觉＝叙事可复制性</text>
+    <rect x="408" y="697" width="240" height="32" rx="9" fill="#135266"/><text x="528" y="717" text-anchor="middle" fill="#DDF7F3">内容 × 行为＝意图转化真实性</text>
+    <rect x="658" y="697" width="240" height="32" rx="9" fill="#135266"/><text x="778" y="717" text-anchor="middle" fill="#DDF7F3">行为 × 承载＝增长过载边界</text>
+    <rect x="908" y="697" width="240" height="32" rx="9" fill="#135266"/><text x="1028" y="717" text-anchor="middle" fill="#DDF7F3">视觉 × 承载＝吸引—拥挤张力</text>
+    <rect x="1158" y="697" width="124" height="32" rx="9" fill="#12AB9B"/><text x="1220" y="717" text-anchor="middle" fill="#fff">统一可信度</text>
+  </g>
+
+  <path d="M720 746 L720 772" stroke="#9CB0BA" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Decisions -->
+  <rect x="28" y="772" width="1384" height="104" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <rect x="46" y="790" width="30" height="30" rx="8" fill="#0C3849"/>
+  <text x="61" y="810" text-anchor="middle" class="cn label white">03</text>
+  <text x="88" y="800" class="cn h2">进入 Agent 协作与城市决策</text>
+  <text x="88" y="818" class="cn small">趋势预测 Agent × 风险校准 Agent × 解释验证 Agent</text>
+  <g class="cn">
+    <rect x="390" y="791" width="170" height="56" rx="10" fill="#E6F8F5"/><text x="406" y="811" class="label teal">增长潜力</text><text x="406" y="836" class="h1 teal">82 / 100</text>
+    <rect x="570" y="791" width="170" height="56" rx="10" fill="#E9F1FF"/><text x="586" y="811" class="label blue">城市承载力</text><text x="586" y="836" class="h1 blue">68 / 100</text>
+    <rect x="750" y="791" width="170" height="56" rx="10" fill="#FFF4DF"/><text x="766" y="811" class="label orange">过载风险</text><text x="766" y="836" class="h1 orange">43 / 100</text>
+    <rect x="930" y="791" width="170" height="56" rx="10" fill="#EAF7F0"/><text x="946" y="811" class="label green">当前阶段</text><text x="946" y="836" class="h1 green">增长期</text>
+    <rect x="1110" y="791" width="274" height="56" rx="10" fill="#0C3849"/><text x="1126" y="811" class="label white">平台行动建议</text><text x="1126" y="836" class="h2 white">供给 · 产品 · 营销 · 分流</text>
+  </g>
+  <text x="28" y="894" class="cn small">概念演示｜指标与分值均为 PoC 样例；正式应用需接入授权数据、完成历史回测，并保留人工审核与异常退回机制。</text>
+</svg>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CitySpark 多智能体工作流概念验证：城市增长潜力、承载力与过载风险的可解释规则演示。">
+  <title>CitySpark Multi-Agent Workflow PoC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="CitySpark 首页">
+      <span class="brand-mark">✦</span>
+      <span><strong>CitySpark</strong><small>城市先机雷达</small></span>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#workflow">工作流</a>
+      <a href="#scenarios">情景</a>
+      <a href="#backtest">回测框架</a>
+      <a id="source-link" class="button button-ghost" href="../">查看源码</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow">MULTI-AGENT WORKFLOW · v1.1</p>
+        <h1>在放大城市热度前，<br><span>先判断它能否承接。</span></h1>
+        <p class="lead">CitySpark 面向旅游平台，把内容、视觉、行为与承载信号编排为一次透明、可追溯的城市判断。</p>
+        <div class="notice"><strong>synthetic_demo</strong><span>示例数据不构成真实城市预测</span></div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#scoreboard">查看本次结果</a>
+          <a class="button button-secondary" href="#limitations">了解边界</a>
+        </div>
+      </div>
+      <figure class="product-shot">
+        <img src="assets/dashboard.png" alt="CitySpark 云南建水城市生命力分析概念页">
+        <figcaption>现有产品概念页；页面内示意分数与本次程序实算结果分开理解。</figcaption>
+      </figure>
+    </section>
+
+    <section id="scoreboard" class="score-section shell section">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURRENT RUN</p><h2>云南建水 · 规则实算结果</h2></div>
+        <p id="run-meta" class="section-note">正在读取结构化结果…</p>
+      </div>
+      <div class="score-grid">
+        <article class="score-card score-potential"><span>增长潜力</span><strong id="potential-score">--</strong><small>/ 100</small><p>文本 × 视觉 × 行为</p></article>
+        <article class="score-card score-capacity"><span>城市承载力</span><strong id="capacity-score">--</strong><small>/ 100</small><p>供给 × 交通 × 空间</p></article>
+        <article class="score-card score-risk"><span>过载风险</span><strong id="risk-score">--</strong><small>/ 100</small><p>增长压力 × 承载缺口</p></article>
+        <article class="score-card score-stage"><span>当前阶段</span><strong id="city-stage">--</strong><p id="final-decision">正在计算…</p></article>
+      </div>
+      <div id="flags" class="flag-list" aria-label="冲突标记"></div>
+    </section>
+
+    <section id="workflow" class="shell section">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHY FOUR AGENTS</p><h2>一个判断，四种专业视角</h2></div>
+        <p class="section-note">每个 Agent 都接收明确输入，并返回统一、可序列化的证据结构。</p>
+      </div>
+      <div class="agent-grid">
+        <article><b>A1</b><h3>数据治理</h3><p>验证字段、统一平台、双重去重，形成数据溯源与行为信号。</p><span>可信数据入口</span></article>
+        <article><b>A2</b><h3>文本洞察</h3><p>用配置化中文规则识别主题、叙事迁移与旅行意图阶段。</p><span>规则型语义 PoC</span></article>
+        <article><b>A3</b><h3>视觉理解</h3><p>聚合预提取视觉标签，计算独特性、一致性及同质化惩罚。</p><span>不执行图片识别</span></article>
+        <article><b>A4</b><h3>城市承载</h3><p>从住宿、价格、交通、公共空间与服务评估承载和过载风险。</p><span>行动建议映射</span></article>
+      </div>
+      <figure class="wide-visual">
+        <img src="assets/agent-architecture.svg" alt="CitySpark 四 Agent 与 Supervisor 架构图">
+      </figure>
+    </section>
+
+    <section class="dark-section">
+      <div class="shell section evidence-layout">
+        <div>
+          <p class="eyebrow light">EVIDENCE CHAIN</p>
+          <h2>结论不是黑盒，<br>每一步都有来路。</h2>
+          <p>Supervisor 依次收集治理、文本、视觉和承载证据，再合成分数、冲突标记与行动建议。</p>
+        </div>
+        <ol id="evidence-chain" class="evidence-chain"><li>正在读取证据链…</li></ol>
+      </div>
+    </section>
+
+    <section id="scenarios" class="shell section">
+      <div class="section-heading">
+        <div><p class="eyebrow">SCENARIO STRESS TEST</p><h2>同一座城市，三种传播节奏</h2></div>
+        <p class="section-note">情景分析用于压力测试，不是对未来客流的真实预测。</p>
+      </div>
+      <div id="scenario-grid" class="scenario-grid"><p>正在读取情景结果…</p></div>
+    </section>
+
+    <section id="backtest" class="backtest-section">
+      <div class="shell section backtest-layout">
+        <div class="backtest-copy">
+          <p class="eyebrow">SYNTHETIC BACKTEST INTERFACE</p>
+          <h2>历史回测框架演示，<br>验证的是流程，不是准确率。</h2>
+          <p>匿名案例统一通过同一套 Supervisor，验证批量运行、阶段对比、MAE 与失败收集接口。</p>
+          <div class="mini-metrics">
+            <div><strong id="case-count">--</strong><span>匿名案例</span></div>
+            <div><strong id="stage-agreement">--</strong><span>阶段一致率*</span></div>
+            <div><strong id="potential-mae">--</strong><span>潜力 MAE*</span></div>
+          </div>
+          <small>* 仅为 synthetic_backtest_demo 流程输出，不是预测准确率或商业有效性证据。</small>
+        </div>
+        <figure class="method-visual"><img src="assets/methodology-backtest.svg" alt="CitySpark 方法依据与历史回测框架概念页"></figure>
+      </div>
+    </section>
+
+    <section id="limitations" class="shell section boundaries">
+      <div class="section-heading"><div><p class="eyebrow">BUILD BOUNDARIES</p><h2>已实现与未实现</h2></div></div>
+      <div class="boundary-grid">
+        <article class="done"><h3>已实现</h3><ul><li>四个规则型轻量 Agent</li><li>Supervisor 顺序编排</li><li>配置化评分与公式追踪</li><li>证据链与冲突标记</li><li>三情景压力测试</li><li>synthetic 回测接口</li><li>JSON 输出与标准库测试</li><li>响应式静态展示页</li></ul></article>
+        <article class="not-done"><h3>未实现</h3><ul><li>真实平台数据与爬虫</li><li>真实语言或视觉模型</li><li>真实历史准确率验证</li><li>实时承载数据</li><li>生产级部署</li><li>商业预测系统</li></ul></article>
+      </div>
+      <div class="compliance"><strong>数据与合规</strong><p>所有帖子、互动量、视觉特征、行为指数、承载指标和回测案例均为人工构造的 synthetic 数据，不包含个人信息或平台凭据。</p></div>
+    </section>
+  </main>
+
+  <footer><div class="shell"><span>CitySpark Multi-Agent Workflow PoC · v1.1</span><span>MIT License · CitySpark PoC Contributors</span></div></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

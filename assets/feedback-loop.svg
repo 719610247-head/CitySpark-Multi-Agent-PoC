@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <style>
+      .cn{font-family:'Noto Sans SC','Microsoft YaHei','PingFang SC',Arial,sans-serif}
+      .title{font-size:25px;font-weight:700;fill:#092330}.h1{font-size:17px;font-weight:700;fill:#092330}
+      .h2{font-size:14px;font-weight:700;fill:#092330}.body{font-size:11px;font-weight:400;fill:#5D717D}
+      .small{font-size:10px;font-weight:400;fill:#889AA5}.label{font-size:10px;font-weight:600}
+      .white{fill:#fff}.teal{fill:#12AB9B}.blue{fill:#3D7FFF}.orange{fill:#F59B23}.green{fill:#2F9E6B}.navy{fill:#0C3849}
+    </style>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0B3245" flood-opacity="0.055"/>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#9CB0BA"/>
+    </marker>
+    <linearGradient id="button" x1="0" x2="1"><stop offset="0" stop-color="#0C485A"/><stop offset="1" stop-color="#12AB9B"/></linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="#F4F8FA"/>
+
+  <!-- Header -->
+  <rect x="28" y="28" width="44" height="44" rx="12" fill="#0C3849"/>
+  <path d="M50 38 L54 48 L64 52 L54 56 L50 66 L46 56 L36 52 L46 48 Z" fill="#fff"/>
+  <text x="88" y="45" class="cn label teal" font-size="14">CitySpark 城市先机雷达</text>
+  <rect x="260" y="31" width="108" height="23" rx="12" fill="#E6F8F5"/>
+  <text x="314" y="47" text-anchor="middle" class="cn label teal">反馈学习控制台</text>
+  <text x="88" y="78" class="cn title">云南·建水｜反馈闭环页</text>
+  <rect x="1027" y="34" width="104" height="31" rx="16" fill="#fff" stroke="#D9E4EA"/>
+  <text x="1079" y="54" text-anchor="middle" class="cn label navy">第 3 / 4 周</text>
+  <rect x="1141" y="34" width="101" height="31" rx="16" fill="#FFF4DF"/>
+  <text x="1191" y="54" text-anchor="middle" class="cn label" fill="#A7610E">PoC 概念演示</text>
+  <rect x="1252" y="34" width="160" height="31" rx="9" fill="#0C3849"/>
+  <text x="1332" y="54" text-anchor="middle" class="cn label white">生成闭环复盘报告  &gt;</text>
+
+  <!-- Cycle context -->
+  <rect x="28" y="108" width="1384" height="106" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="48" y="135" class="cn h2">策略实验周期 #03｜基准情景运行中</text>
+  <text x="48" y="155" class="cn small">当前策略包 v1.3 · 数据窗口 2026.07.05—2026.07.19 · 下一次自动评估 18 小时后</text>
+  <rect x="48" y="172" width="104" height="27" rx="14" fill="#E6F8F5"/>
+  <circle cx="63" cy="185.5" r="4" fill="#12AB9B"/><text x="75" y="189" class="cn label teal">运行稳定</text>
+  <rect x="161" y="172" width="130" height="27" rx="14" fill="#E9F1FF"/>
+  <text x="226" y="189" text-anchor="middle" class="cn label blue">已回收 4,286 条反馈</text>
+
+  <line x1="330" y1="130" x2="330" y2="194" stroke="#E7EEF2"/>
+  <g class="cn">
+    <text x="360" y="134" class="small">预订意图变化</text><text x="360" y="171" class="title teal" font-size="27">+9.4%</text><text x="360" y="191" class="small">目标 ≥ 8%</text>
+    <text x="520" y="134" class="small">承载力变化</text><text x="520" y="171" class="title blue" font-size="27">+4</text><text x="553" y="171" class="small">分</text><text x="520" y="191" class="small">外围供给已增加</text>
+    <text x="660" y="134" class="small">过载风险变化</text><text x="660" y="171" class="title orange" font-size="27">+6</text><text x="693" y="171" class="small">分</text><text x="660" y="191" class="small">仍低于停止阈值</text>
+    <text x="810" y="134" class="small">因果置信度</text><text x="810" y="171" class="title green" font-size="27">81%</text><text x="810" y="191" class="small">已排除主要外部扰动</text>
+  </g>
+  <line x1="948" y1="130" x2="948" y2="194" stroke="#E7EEF2"/>
+  <text x="976" y="136" class="cn small">AI 阶段判断</text>
+  <text x="976" y="160" class="cn h2">策略有效，但流量增速快于承载改善速度</text>
+  <text x="976" y="184" class="cn body">建议保持基准投放，不进入激进情景；优先完成外围住宿与线路分流。</text>
+
+  <!-- Left: execution and feedback inputs -->
+  <rect x="28" y="232" width="322" height="512" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="48" y="260" class="cn h1">策略执行与反馈回收</text>
+  <rect x="266" y="246" width="64" height="25" rx="13" fill="#E6F8F5"/>
+  <text x="298" y="262" text-anchor="middle" class="cn label teal">实时同步</text>
+  <line x1="48" y1="280" x2="330" y2="280" stroke="#E7EEF2"/>
+
+  <!-- execution items -->
+  <text x="48" y="307" class="cn label navy">策略执行进度</text>
+  <rect x="48" y="319" width="282" height="72" rx="10" fill="#F8FCFB" stroke="#CDECE6"/>
+  <rect x="60" y="331" width="28" height="28" rx="8" fill="#12AB9B"/><text x="74" y="350" text-anchor="middle" class="cn label white">供</text>
+  <text x="98" y="340" class="cn h2">外围住宿伙伴招募</text><text x="98" y="358" class="cn small">18 / 25 家已完成签约</text>
+  <rect x="60" y="373" width="246" height="6" rx="3" fill="#E4ECEF"/><rect x="60" y="373" width="177" height="6" rx="3" fill="#12AB9B"/>
+
+  <rect x="48" y="401" width="282" height="72" rx="10" fill="#F8FAFF" stroke="#D8E4FF"/>
+  <rect x="60" y="413" width="28" height="28" rx="8" fill="#3D7FFF"/><text x="74" y="432" text-anchor="middle" class="cn label white">产</text>
+  <text x="98" y="422" class="cn h2">分流线路 MVP</text><text x="98" y="440" class="cn small">2 条已上线 · 612 次详情浏览</text>
+  <rect x="60" y="455" width="246" height="6" rx="3" fill="#E4ECEF"/><rect x="60" y="455" width="211" height="6" rx="3" fill="#3D7FFF"/>
+
+  <rect x="48" y="483" width="282" height="72" rx="10" fill="#FFFBF4" stroke="#F9E1B8"/>
+  <rect x="60" y="495" width="28" height="28" rx="8" fill="#F59B23"/><text x="74" y="514" text-anchor="middle" class="cn label white">营</text>
+  <text x="98" y="504" class="cn h2">慢生活内容 A/B</text><text x="98" y="522" class="cn small">3 组内容 · 已完成 64% 样本</text>
+  <rect x="60" y="537" width="246" height="6" rx="3" fill="#E4ECEF"/><rect x="60" y="537" width="157" height="6" rx="3" fill="#F59B23"/>
+
+  <text x="48" y="584" class="cn label navy">四类反馈信号</text>
+  <g class="cn small">
+    <rect x="48" y="596" width="136" height="34" rx="9" fill="#E6F8F5"/><circle cx="62" cy="613" r="4" fill="#12AB9B"/><text x="73" y="617">内容：语义与口碑</text>
+    <rect x="194" y="596" width="136" height="34" rx="9" fill="#E9F1FF"/><circle cx="208" cy="613" r="4" fill="#3D7FFF"/><text x="219" y="617">行为：搜索与预订</text>
+    <rect x="48" y="640" width="136" height="34" rx="9" fill="#EAF7F0"/><circle cx="62" cy="657" r="4" fill="#2F9E6B"/><text x="73" y="661">城市：供给与拥挤</text>
+    <rect x="194" y="640" width="136" height="34" rx="9" fill="#FFF4DF"/><circle cx="208" cy="657" r="4" fill="#F59B23"/><text x="219" y="661">人工：运营与审核</text>
+  </g>
+  <rect x="48" y="694" width="282" height="34" rx="9" fill="#F4F8FA"/>
+  <text x="60" y="716" class="cn small">数据质量 92% · 缺失 3.1% · 异常 1.8%</text>
+
+  <!-- Center: closed loop -->
+  <rect x="366" y="232" width="676" height="512" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="386" y="260" class="cn h1">AI 反馈闭环与效果归因</text>
+  <rect x="837" y="246" width="86" height="25" rx="13" fill="#E6F8F5"/><text x="880" y="262" text-anchor="middle" class="cn label teal">循环 #03</text>
+  <rect x="931" y="246" width="91" height="25" rx="7" fill="#F4F8FA" stroke="#D9E4EA"/><text x="976" y="262" text-anchor="middle" class="cn label navy">查看全链路</text>
+
+  <!-- loop diagram -->
+  <rect x="386" y="287" width="636" height="172" rx="12" fill="#F8FBFC"/>
+  <text x="402" y="311" class="cn label navy">策略—反馈—学习—审批闭环</text>
+  <path d="M461 371 C461 323 528 313 568 340" fill="none" stroke="#B5C8D1" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M611 340 C657 310 720 323 720 371" fill="none" stroke="#B5C8D1" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M720 394 C720 441 657 450 611 421" fill="none" stroke="#B5C8D1" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M568 421 C528 450 461 441 461 394" fill="none" stroke="#12AB9B" stroke-width="2" marker-end="url(#arrow)"/>
+  <g class="cn">
+    <circle cx="461" cy="382" r="38" fill="#0C3849"/><text x="461" y="379" text-anchor="middle" class="label white">策略下发</text><text x="461" y="395" text-anchor="middle" class="small" fill="#C7E4E7">v1.3</text>
+    <circle cx="590" cy="337" r="38" fill="#12AB9B"/><text x="590" y="334" text-anchor="middle" class="label white">反馈回收</text><text x="590" y="350" text-anchor="middle" class="small" fill="#E1F9F5">4,286</text>
+    <circle cx="720" cy="382" r="38" fill="#3D7FFF"/><text x="720" y="379" text-anchor="middle" class="label white">效果归因</text><text x="720" y="395" text-anchor="middle" class="small" fill="#E7EFFF">81%</text>
+    <circle cx="590" cy="426" r="38" fill="#F59B23"/><text x="590" y="423" text-anchor="middle" class="label white">风险校准</text><text x="590" y="439" text-anchor="middle" class="small" fill="#FFF5E1">+6</text>
+    <rect x="809" y="330" width="192" height="104" rx="11" fill="#fff" stroke="#D9E4EA"/>
+    <text x="825" y="352" class="label blue">版本门控</text>
+    <circle cx="828" cy="373" r="4" fill="#2F9E6B"/><text x="840" y="377" class="body">离线回测通过</text>
+    <circle cx="828" cy="396" r="4" fill="#2F9E6B"/><text x="840" y="400" class="body">风险阈值通过</text>
+    <circle cx="828" cy="419" r="4" fill="#F59B23"/><text x="840" y="423" class="body">等待人工审批</text>
+  </g>
+
+  <!-- trend and attribution -->
+  <text x="386" y="490" class="cn label navy">策略效果趋势与基线对照</text>
+  <rect x="386" y="502" width="382" height="206" rx="11" fill="#fff" stroke="#E1E9ED"/>
+  <g stroke="#E7EEF2" stroke-width="1"><line x1="420" y1="535" x2="748" y2="535"/><line x1="420" y1="575" x2="748" y2="575"/><line x1="420" y1="615" x2="748" y2="615"/><line x1="420" y1="655" x2="748" y2="655"/><line x1="420" y1="685" x2="748" y2="685"/></g>
+  <polyline points="420,662 484,650 548,629 612,606 676,569 740,542" fill="none" stroke="#12AB9B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="420,662 484,657 548,650 612,640 676,630 740,621" fill="none" stroke="#A8BAC3" stroke-width="2" stroke-dasharray="6 5"/>
+  <g fill="#12AB9B"><circle cx="420" cy="662" r="4"/><circle cx="484" cy="650" r="4"/><circle cx="548" cy="629" r="4"/><circle cx="612" cy="606" r="4"/><circle cx="676" cy="569" r="4"/><circle cx="740" cy="542" r="5"/></g>
+  <text x="420" y="525" class="cn small">— 实验组</text><text x="488" y="525" class="cn small" fill="#9AAAB2">- - 合成基线</text>
+  <text x="420" y="701" class="cn small">W-3</text><text x="550" y="701" class="cn small">W-2</text><text x="675" y="701" class="cn small">W-1</text><text x="729" y="701" class="cn small">W0</text>
+
+  <rect x="780" y="502" width="242" height="206" rx="11" fill="#F8FBFC"/>
+  <text x="796" y="527" class="cn label navy">增量效果归因</text>
+  <text x="796" y="552" class="cn body">策略净增量</text><text x="990" y="552" text-anchor="end" class="cn h2 teal">+7.1%</text>
+  <rect x="796" y="562" width="194" height="7" rx="4" fill="#E4ECEF"/><rect x="796" y="562" width="144" height="7" rx="4" fill="#12AB9B"/>
+  <text x="796" y="592" class="cn body">节假日影响</text><text x="990" y="592" text-anchor="end" class="cn h2 blue">+1.8%</text>
+  <rect x="796" y="602" width="194" height="7" rx="4" fill="#E4ECEF"/><rect x="796" y="602" width="57" height="7" rx="4" fill="#3D7FFF"/>
+  <text x="796" y="632" class="cn body">天气与外部事件</text><text x="990" y="632" text-anchor="end" class="cn h2 orange">+0.5%</text>
+  <rect x="796" y="642" width="194" height="7" rx="4" fill="#E4ECEF"/><rect x="796" y="642" width="23" height="7" rx="4" fill="#F59B23"/>
+  <rect x="796" y="666" width="194" height="27" rx="8" fill="#E6F8F5"/>
+  <text x="893" y="684" text-anchor="middle" class="cn label teal">通过反事实基线校验</text>
+
+  <!-- Right: learning log and human control -->
+  <rect x="1058" y="232" width="354" height="512" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="1078" y="260" class="cn h1">AI 学习日志与人工控制</text>
+  <rect x="1328" y="246" width="64" height="25" rx="13" fill="#FFF4DF"/><text x="1360" y="262" text-anchor="middle" class="cn label orange">待审批 1</text>
+  <line x1="1078" y1="280" x2="1392" y2="280" stroke="#E7EEF2"/>
+
+  <text x="1078" y="307" class="cn label teal">本轮学习结论</text>
+  <rect x="1078" y="319" width="314" height="92" rx="10" fill="#E6F8F5"/>
+  <text x="1094" y="343" class="cn h2">外围住宿供给是当前首要杠杆</text>
+  <text x="1094" y="365" class="cn body">其对承载改善的贡献由 0.21 上调至 0.29；</text>
+  <text x="1094" y="383" class="cn body">核心区内容曝光的边际收益开始下降。</text>
+  <rect x="1094" y="391" width="96" height="8" rx="4" fill="#CDECE6"/><rect x="1094" y="391" width="72" height="8" rx="4" fill="#12AB9B"/>
+  <text x="1200" y="399" class="cn small">可信度 81%</text>
+
+  <text x="1078" y="442" class="cn label blue">模型更新建议</text>
+  <rect x="1078" y="454" width="314" height="109" rx="10" fill="#F8FAFF" stroke="#D8E4FF"/>
+  <text x="1094" y="478" class="cn h2">候选版本 v1.4</text>
+  <circle cx="1098" cy="499" r="4" fill="#3D7FFF"/><text x="1110" y="503" class="cn body">承载约束权重：0.24 调至 0.31</text>
+  <circle cx="1098" cy="523" r="4" fill="#3D7FFF"/><text x="1110" y="527" class="cn body">核心区曝光上限：下调 12%</text>
+  <circle cx="1098" cy="547" r="4" fill="#3D7FFF"/><text x="1110" y="551" class="cn body">新增外围住宿覆盖率特征</text>
+
+  <text x="1078" y="594" class="cn label orange">审批与回滚</text>
+  <rect x="1078" y="606" width="149" height="42" rx="9" fill="#0C3849"/><text x="1152" y="632" text-anchor="middle" class="cn label white">批准并进入灰度</text>
+  <rect x="1237" y="606" width="155" height="42" rx="9" fill="#fff" stroke="#D9E4EA"/><text x="1314" y="632" text-anchor="middle" class="cn label navy">退回并补充证据</text>
+  <rect x="1078" y="660" width="314" height="58" rx="10" fill="#FFF8EA"/>
+  <circle cx="1094" cy="679" r="4" fill="#F59B23"/><text x="1106" y="683" class="cn body">新版本仅对 10% 流量灰度验证</text>
+  <circle cx="1094" cy="701" r="4" fill="#F59B23"/><text x="1106" y="705" class="cn body">异常时一键回滚至 v1.3</text>
+  <text x="1078" y="735" class="cn small">所有权重、审批人和回滚记录均写入审计日志。</text>
+
+  <!-- Bottom next cycle -->
+  <rect x="28" y="760" width="1384" height="116" rx="14" fill="#fff" stroke="#D9E4EA" filter="url(#shadow)"/>
+  <text x="48" y="788" class="cn h2">下一轮闭环动作｜v1.3 升级至 v1.4</text>
+  <text x="48" y="807" class="cn small">先灰度、再回测、后放大；任何异常均保留人工中止权</text>
+  <g class="cn">
+    <rect x="344" y="786" width="212" height="66" rx="10" fill="#E6F8F5"/><text x="360" y="807" class="label teal">01 补齐证据</text><text x="360" y="831" class="body">再收集 7 天外围住宿与价格数据</text>
+    <rect x="568" y="786" width="212" height="66" rx="10" fill="#E9F1FF"/><text x="584" y="807" class="label blue">02 灰度验证</text><text x="584" y="831" class="body">10% 流量运行候选模型 v1.4</text>
+    <rect x="792" y="786" width="212" height="66" rx="10" fill="#FFF4DF"/><text x="808" y="807" class="label orange">03 风险复核</text><text x="808" y="831" class="body">监测价格、拥挤与负面口碑阈值</text>
+    <rect x="1016" y="786" width="212" height="66" rx="10" fill="#EAF7F0"/><text x="1032" y="807" class="label green">04 决策升级</text><text x="1032" y="831" class="body">人工批准后替换正式策略版本</text>
+    <rect x="1240" y="786" width="152" height="66" rx="10" fill="url(#button)"/><text x="1316" y="812" text-anchor="middle" class="label white">创建下一周期</text><text x="1316" y="834" text-anchor="middle" class="small" fill="#D9F5F1">同步至飞书任务</text>
+  </g>
+  <text x="28" y="895" class="cn small">概念演示｜反馈、归因与模型权重均为 PoC 样例；正式应用需接入授权数据，建立对照实验、异常回滚和人工审批机制。</text>
+</svg>

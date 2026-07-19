@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">CitySpark Multi-Agent Workflow PoC 架构图</title>
+  <desc id="desc">Supervisor 依次调用数据治理、文本洞察、视觉理解和城市承载四个 Agent，输出可解释城市判断。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6d91a2"/>
+    </marker>
+    <style>
+      .cn { font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+      .title { fill: #0b3445; font-size: 30px; font-weight: 700; }
+      .subtitle { fill: #637d88; font-size: 15px; }
+      .h2 { fill: #0b3445; font-size: 19px; font-weight: 700; }
+      .body { fill: #526d78; font-size: 14px; }
+      .tag { fill: #087f79; font-size: 13px; font-weight: 700; }
+      .small { fill: #718993; font-size: 12px; }
+    </style>
+  </defs>
+  <rect width="1400" height="760" fill="#f3f8fa"/>
+  <text x="56" y="62" class="cn title">CitySpark Multi-Agent Workflow PoC</text>
+  <text x="56" y="91" class="cn subtitle">四个轻量 Agent · 顺序编排 · 透明规则 · 结构化证据</text>
+  <rect x="56" y="126" width="1288" height="94" rx="18" fill="#ffffff" stroke="#c8dbe3"/>
+  <rect x="76" y="146" width="112" height="54" rx="12" fill="#e3f6f2"/>
+  <text x="132" y="168" text-anchor="middle" class="cn tag">INPUT</text>
+  <text x="132" y="187" text-anchor="middle" class="cn small">synthetic_demo</text>
+  <text x="218" y="164" class="cn h2">jianshui_demo.json</text>
+  <text x="218" y="190" class="cn body">24 条演示文本 · 10 组预提取视觉特征 · W-5 至 W0 行为信号 · 标准化承载指标</text>
+
+  <path d="M700 220 L700 258" stroke="#6d91a2" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="244" y="268" width="912" height="92" rx="18" fill="#0b3b4c"/>
+  <text x="700" y="305" text-anchor="middle" class="cn" fill="#ffffff" font-size="22" font-weight="700">Supervisor</text>
+  <text x="700" y="334" text-anchor="middle" class="cn" fill="#cbe1e8" font-size="14">依次调用 · 合并分数 · 检查增长/承载冲突 · 生成证据链与最终建议</text>
+
+  <path d="M700 360 L700 395 L194 395 L194 430" fill="none" stroke="#6d91a2" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M700 360 L700 395 L531 395 L531 430" fill="none" stroke="#6d91a2" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M700 360 L700 395 L869 395 L869 430" fill="none" stroke="#6d91a2" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M700 360 L700 395 L1206 395 L1206 430" fill="none" stroke="#6d91a2" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="56" y="440" width="276" height="158" rx="16" fill="#ffffff" stroke="#a9d9ca" stroke-width="2"/>
+  <rect x="76" y="460" width="42" height="30" rx="9" fill="#2f9c6c"/>
+  <text x="97" y="481" text-anchor="middle" class="cn" fill="#fff" font-size="13" font-weight="700">A1</text>
+  <text x="132" y="482" class="cn h2">数据治理 Agent</text>
+  <text x="76" y="518" class="cn body">字段检查 · 平台归一 · 去重</text>
+  <text x="76" y="545" class="cn body">完整度 · 来源数 · 行为增长</text>
+  <text x="76" y="575" class="cn tag">输出：治理文本 + 行为信号</text>
+
+  <rect x="393" y="440" width="276" height="158" rx="16" fill="#ffffff" stroke="#79cfc5" stroke-width="2"/>
+  <rect x="413" y="460" width="42" height="30" rx="9" fill="#11a69b"/>
+  <text x="434" y="481" text-anchor="middle" class="cn" fill="#fff" font-size="13" font-weight="700">A2</text>
+  <text x="469" y="482" class="cn h2">文本洞察 Agent</text>
+  <text x="413" y="518" class="cn body">主题词 · 意图阶段 · 叙事迁移</text>
+  <text x="413" y="545" class="cn body">透明关键词规则与加权计算</text>
+  <text x="413" y="575" class="cn tag">输出：文本信号 + 短文证据</text>
+
+  <rect x="731" y="440" width="276" height="158" rx="16" fill="#ffffff" stroke="#f2bd6c" stroke-width="2"/>
+  <rect x="751" y="460" width="42" height="30" rx="9" fill="#f39a1f"/>
+  <text x="772" y="481" text-anchor="middle" class="cn" fill="#fff" font-size="13" font-weight="700">A3</text>
+  <text x="807" y="482" class="cn h2">视觉理解 Agent</text>
+  <text x="751" y="518" class="cn body">只聚合预提取视觉标签</text>
+  <text x="751" y="545" class="cn body">独特性 · 可复制性 · 符号一致性</text>
+  <text x="751" y="575" class="cn tag">输出：视觉信号 + 核心符号</text>
+
+  <rect x="1068" y="440" width="276" height="158" rx="16" fill="#ffffff" stroke="#9cbcf4" stroke-width="2"/>
+  <rect x="1088" y="460" width="42" height="30" rx="9" fill="#3f7ef3"/>
+  <text x="1109" y="481" text-anchor="middle" class="cn" fill="#fff" font-size="13" font-weight="700">A4</text>
+  <text x="1144" y="482" class="cn h2">城市承载 Agent</text>
+  <text x="1088" y="518" class="cn body">住宿 · 价格 · 交通 · 空间 · 服务</text>
+  <text x="1088" y="545" class="cn body">承载短板 · 拥挤压力 · 过载风险</text>
+  <text x="1088" y="575" class="cn tag">输出：承载分 + 风险分</text>
+
+  <path d="M194 598 L194 630 L700 630 L700 656" fill="none" stroke="#6d91a2" stroke-width="2"/>
+  <path d="M531 598 L531 630" stroke="#6d91a2" stroke-width="2"/>
+  <path d="M869 598 L869 630" stroke="#6d91a2" stroke-width="2"/>
+  <path d="M1206 598 L1206 630 L700 630" fill="none" stroke="#6d91a2" stroke-width="2"/>
+  <rect x="244" y="656" width="912" height="70" rx="18" fill="#e5f5f1" stroke="#9fd3c7"/>
+  <text x="700" y="685" text-anchor="middle" class="cn h2">result.json：增长潜力 · 承载力 · 过载风险 · 城市阶段 · 建议 · 证据链 · 局限性</text>
+  <text x="700" y="709" text-anchor="middle" class="cn small">示例数据不构成真实城市预测</text>
+</svg>

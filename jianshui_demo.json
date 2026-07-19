@@ -1,0 +1,377 @@
+{
+  "metadata": {
+    "city": "云南建水",
+    "observation_window": "W-5 至 W0（六个演示窗口）",
+    "data_type": "synthetic_demo",
+    "disclaimer": "本文件全部内容均为人工构造的 synthetic_demo，仅用于验证 Agent 工作流；不代表任何平台真实数据，示例数据不构成真实城市预测。",
+    "visual_feature_note": "visual_features 代表视觉模型预提取结果，本 PoC 不执行真实图片识别。"
+  },
+  "posts": [
+    {
+      "id": "P001",
+      "platform": "xhs_demo",
+      "time_window": "W-5",
+      "text": "第一次看到建水古城的红墙和古井，好美，先收藏这份滇南慢生活。",
+      "likes": 128,
+      "saves": 46,
+      "comments": 12
+    },
+    {
+      "id": "P002",
+      "platform": "douyin_demo",
+      "time_window": "W-5",
+      "text": "米轨小火车穿过田野的画面太治愈，想去建水看看。",
+      "likes": 156,
+      "saves": 35,
+      "comments": 18
+    },
+    {
+      "id": "P003",
+      "platform": "dianping_demo",
+      "time_window": "W-5",
+      "text": "建水烧豆腐很有烟火气，古城慢生活值得种草。",
+      "likes": 92,
+      "saves": 31,
+      "comments": 9
+    },
+    {
+      "id": "P004",
+      "platform": "qunar_demo",
+      "time_window": "W-5",
+      "text": "滇南传统建筑和非遗小店很有特色，好美的周末灵感。",
+      "likes": 84,
+      "saves": 29,
+      "comments": 7
+    },
+    {
+      "id": "P005",
+      "platform": "xhs_demo",
+      "time_window": "W-4",
+      "text": "收藏了建水古城的古井地图，喜欢这种不赶时间的慢生活。",
+      "likes": 174,
+      "saves": 69,
+      "comments": 16
+    },
+    {
+      "id": "P006",
+      "platform": "douyin_demo",
+      "time_window": "W-4",
+      "text": "米轨小火车和红墙同框很惊喜，想去拍一组滇南旅行照片。",
+      "likes": 218,
+      "saves": 61,
+      "comments": 24
+    },
+    {
+      "id": "P007",
+      "platform": "dianping_demo",
+      "time_window": "W-4",
+      "text": "烧豆腐配古城夜色很舒服，这份非遗小吃清单先种草。",
+      "likes": 133,
+      "saves": 54,
+      "comments": 14
+    },
+    {
+      "id": "P008",
+      "platform": "qunar_demo",
+      "time_window": "W-4",
+      "text": "建水的滇南建筑细节很好看，收藏作为下一次周末旅行灵感。",
+      "likes": 119,
+      "saves": 48,
+      "comments": 11
+    },
+    {
+      "id": "P009",
+      "platform": "xhs_demo",
+      "time_window": "W-3",
+      "text": "想做一份建水古城两天攻略，周末走古井和烧豆腐路线。",
+      "likes": 246,
+      "saves": 103,
+      "comments": 31
+    },
+    {
+      "id": "P010",
+      "platform": "douyin_demo",
+      "time_window": "W-3",
+      "text": "米轨小火车怎么去，古城加团山村路线一天能走完吗？",
+      "likes": 271,
+      "saves": 96,
+      "comments": 45
+    },
+    {
+      "id": "P011",
+      "platform": "dianping_demo",
+      "time_window": "W-3",
+      "text": "求推荐建水烧豆腐和非遗体验攻略，安排几天比较舒服？",
+      "likes": 188,
+      "saves": 82,
+      "comments": 38
+    },
+    {
+      "id": "P012",
+      "platform": "qunar_demo",
+      "time_window": "W-3",
+      "text": "周末从昆明去建水怎么去更方便，想走古城慢生活路线。",
+      "likes": 161,
+      "saves": 73,
+      "comments": 29
+    },
+    {
+      "id": "P013",
+      "platform": "xhs_demo",
+      "time_window": "W-2",
+      "text": "建水三天攻略怎么排？古城、古井和米轨小火车都想去。",
+      "likes": 329,
+      "saves": 148,
+      "comments": 51
+    },
+    {
+      "id": "P014",
+      "platform": "douyin_demo",
+      "time_window": "W-2",
+      "text": "周末米轨小火车路线求推荐，想拍红墙和滇南传统建筑。",
+      "likes": 361,
+      "saves": 137,
+      "comments": 57
+    },
+    {
+      "id": "P015",
+      "platform": "dianping_demo",
+      "time_window": "W-2",
+      "text": "古城附近住宿价格怎么样，晚上吃烧豆腐是否方便？",
+      "likes": 231,
+      "saves": 109,
+      "comments": 63
+    },
+    {
+      "id": "P016",
+      "platform": "qunar_demo",
+      "time_window": "W-2",
+      "text": "昆明出发去建水几天合适，古城加周边村落路线值得安排。",
+      "likes": 204,
+      "saves": 98,
+      "comments": 42
+    },
+    {
+      "id": "P017",
+      "platform": "xhs_demo",
+      "time_window": "W-1",
+      "text": "准备预订建水古城外的住宿，价格合适还能避开核心区拥挤。",
+      "likes": 418,
+      "saves": 189,
+      "comments": 76
+    },
+    {
+      "id": "P018",
+      "platform": "douyin_demo",
+      "time_window": "W-1",
+      "text": "米轨小火车需要提前订票吗？期待按收藏的周末两天路线出发。",
+      "likes": 452,
+      "saves": 177,
+      "comments": 88
+    },
+    {
+      "id": "P019",
+      "platform": "dianping_demo",
+      "time_window": "W-1",
+      "text": "想订古城附近酒店，期待夜间烧豆腐体验，也关注旺季价格。",
+      "likes": 296,
+      "saves": 132,
+      "comments": 71
+    },
+    {
+      "id": "P020",
+      "platform": "qunar_demo",
+      "time_window": "W-1",
+      "text": "建水周末路线已确定，怎么去米轨小火车站最方便？",
+      "likes": 268,
+      "saves": 121,
+      "comments": 59
+    },
+    {
+      "id": "P021",
+      "platform": "xhs_demo",
+      "time_window": "W0",
+      "text": "已经预订建水三晚住宿，期待按古城、团山村、米轨小火车路线出发。",
+      "likes": 526,
+      "saves": 238,
+      "comments": 104
+    },
+    {
+      "id": "P022",
+      "platform": "douyin_demo",
+      "time_window": "W0",
+      "text": "周末小火车票已订，酒店价格还能接受，期待建水慢生活。",
+      "likes": 571,
+      "saves": 217,
+      "comments": 119
+    },
+    {
+      "id": "P023",
+      "platform": "dianping_demo",
+      "time_window": "W0",
+      "text": "预订了古城外围住宿，期待早上逛古井、晚上吃烧豆腐。",
+      "likes": 347,
+      "saves": 164,
+      "comments": 92
+    },
+    {
+      "id": "P024",
+      "platform": "dianping_demo",
+      "time_window": "W0",
+      "text": "预订了古城外围住宿，期待早上逛古井、晚上吃烧豆腐。",
+      "likes": 349,
+      "saves": 165,
+      "comments": 93
+    }
+  ],
+  "visual_features": [
+    {
+      "id": "V001",
+      "time_window": "W-5",
+      "scene_type": "古城建筑",
+      "visual_symbols": ["红墙", "古井", "滇南传统建筑"],
+      "uniqueness_score": 88,
+      "replicability_score": 71,
+      "saturation_score": 31
+    },
+    {
+      "id": "V002",
+      "time_window": "W-5",
+      "scene_type": "交通景观",
+      "visual_symbols": ["米轨小火车", "红墙", "田园"],
+      "uniqueness_score": 91,
+      "replicability_score": 76,
+      "saturation_score": 29
+    },
+    {
+      "id": "V003",
+      "time_window": "W-4",
+      "scene_type": "古城街巷",
+      "visual_symbols": ["红墙", "古井", "古城街巷"],
+      "uniqueness_score": 86,
+      "replicability_score": 72,
+      "saturation_score": 34
+    },
+    {
+      "id": "V004",
+      "time_window": "W-4",
+      "scene_type": "地方美食",
+      "visual_symbols": ["烧豆腐摊", "古城街巷", "红墙"],
+      "uniqueness_score": 82,
+      "replicability_score": 79,
+      "saturation_score": 41
+    },
+    {
+      "id": "V005",
+      "time_window": "W-3",
+      "scene_type": "交通景观",
+      "visual_symbols": ["米轨小火车", "滇南传统建筑", "红墙"],
+      "uniqueness_score": 90,
+      "replicability_score": 75,
+      "saturation_score": 36
+    },
+    {
+      "id": "V006",
+      "time_window": "W-3",
+      "scene_type": "古城建筑",
+      "visual_symbols": ["古井", "红墙", "滇南传统建筑"],
+      "uniqueness_score": 84,
+      "replicability_score": 68,
+      "saturation_score": 38
+    },
+    {
+      "id": "V007",
+      "time_window": "W-2",
+      "scene_type": "古城街巷",
+      "visual_symbols": ["红墙", "古井", "烧豆腐摊"],
+      "uniqueness_score": 81,
+      "replicability_score": 74,
+      "saturation_score": 43
+    },
+    {
+      "id": "V008",
+      "time_window": "W-1",
+      "scene_type": "交通景观",
+      "visual_symbols": ["米轨小火车", "红墙", "古井"],
+      "uniqueness_score": 89,
+      "replicability_score": 77,
+      "saturation_score": 45
+    },
+    {
+      "id": "V009",
+      "time_window": "W0",
+      "scene_type": "古城建筑",
+      "visual_symbols": ["古井", "滇南传统建筑", "红墙"],
+      "uniqueness_score": 85,
+      "replicability_score": 70,
+      "saturation_score": 47
+    },
+    {
+      "id": "V010",
+      "time_window": "W0",
+      "scene_type": "地方美食",
+      "visual_symbols": ["烧豆腐摊", "红墙", "古城街巷"],
+      "uniqueness_score": 80,
+      "replicability_score": 78,
+      "saturation_score": 49
+    }
+  ],
+  "behavior_signals": [
+    {
+      "time_window": "W-5",
+      "search_index": 50,
+      "collection_index": 41,
+      "route_query_index": 30,
+      "accommodation_intent_index": 29,
+      "booking_intent_index": 24
+    },
+    {
+      "time_window": "W-4",
+      "search_index": 57,
+      "collection_index": 48,
+      "route_query_index": 36,
+      "accommodation_intent_index": 34,
+      "booking_intent_index": 28
+    },
+    {
+      "time_window": "W-3",
+      "search_index": 64,
+      "collection_index": 56,
+      "route_query_index": 43,
+      "accommodation_intent_index": 41,
+      "booking_intent_index": 35
+    },
+    {
+      "time_window": "W-2",
+      "search_index": 72,
+      "collection_index": 64,
+      "route_query_index": 52,
+      "accommodation_intent_index": 49,
+      "booking_intent_index": 42
+    },
+    {
+      "time_window": "W-1",
+      "search_index": 79,
+      "collection_index": 72,
+      "route_query_index": 63,
+      "accommodation_intent_index": 57,
+      "booking_intent_index": 50
+    },
+    {
+      "time_window": "W0",
+      "search_index": 86,
+      "collection_index": 79,
+      "route_query_index": 72,
+      "accommodation_intent_index": 66,
+      "booking_intent_index": 58
+    }
+  ],
+  "carrying_metrics": {
+    "accommodation_supply": 62,
+    "price_stability": 65,
+    "transport_accessibility": 64,
+    "public_space_capacity": 78,
+    "service_capacity": 72,
+    "crowding_pressure": 32
+  }
+}

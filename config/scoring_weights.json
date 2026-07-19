@@ -1,0 +1,50 @@
+{
+  "algorithm_version": "1.1.0",
+  "potential": {
+    "text_signal_score": 0.4,
+    "visual_signal_score": 0.3,
+    "behavior_signal_score": 0.3
+  },
+  "behavior": {
+    "recent_level": 0.7,
+    "relative_growth": 0.3
+  },
+  "text": {
+    "intent_strength": 0.45,
+    "narrative_growth": 0.35,
+    "positive_signal_ratio": 0.2
+  },
+  "vision": {
+    "average_uniqueness": 0.45,
+    "average_replicability": 0.25,
+    "symbol_coherence": 0.3,
+    "saturation_threshold": 60,
+    "saturation_penalty_per_point": 0.35
+  },
+  "carrying": {
+    "accommodation_supply": 0.25,
+    "price_stability": 0.15,
+    "transport_accessibility": 0.2,
+    "public_space_capacity": 0.2,
+    "service_capacity": 0.2
+  },
+  "overload_risk": {
+    "potential_score": 0.3,
+    "capacity_gap": 0.4,
+    "crowding_pressure": 0.3
+  },
+  "scenarios": {
+    "conservative": {
+      "potential_multiplier": 0.88,
+      "pressure_multiplier": 0.8
+    },
+    "baseline": {
+      "potential_multiplier": 1.0,
+      "pressure_multiplier": 1.0
+    },
+    "rapid_growth": {
+      "potential_multiplier": 1.12,
+      "pressure_multiplier": 1.35
+    }
+  }
+}

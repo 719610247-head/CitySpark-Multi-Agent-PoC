@@ -1,0 +1,740 @@
+{
+  "project": "CitySpark Multi-Agent Workflow PoC",
+  "version": "1.1.0",
+  "run_id": "云南建水-synthetic_demo-v1.1",
+  "city": "云南建水",
+  "data_type": "synthetic_demo",
+  "disclaimer": "本文件全部内容均为人工构造的 synthetic_demo，仅用于验证 Agent 工作流；不代表任何平台真实数据，示例数据不构成真实城市预测。",
+  "formula_trace": {
+    "config_source": "config/scoring_weights.json",
+    "algorithm_version": "1.1.0",
+    "potential": {
+      "inputs": {
+        "text_signal_score": 78.8,
+        "visual_signal_score": 77.0,
+        "behavior_signal_score": 80.5
+      },
+      "weights": {
+        "text_signal_score": 0.4,
+        "visual_signal_score": 0.3,
+        "behavior_signal_score": 0.3
+      },
+      "formula": "Σ signal × configured weight",
+      "result": 78.8
+    },
+    "carrying_capacity": {
+      "inputs": {
+        "accommodation_supply": 62,
+        "price_stability": 65,
+        "transport_accessibility": 64,
+        "public_space_capacity": 78,
+        "service_capacity": 72
+      },
+      "weights": {
+        "accommodation_supply": 0.25,
+        "price_stability": 0.15,
+        "transport_accessibility": 0.2,
+        "public_space_capacity": 0.2,
+        "service_capacity": 0.2
+      },
+      "formula": "Σ carrying metric × configured weight",
+      "result": 68.0
+    },
+    "overload_risk": {
+      "inputs": {
+        "potential_score": 78.8,
+        "capacity_gap": 32.0,
+        "crowding_pressure": 32
+      },
+      "weights": {
+        "potential_score": 0.3,
+        "capacity_gap": 0.4,
+        "crowding_pressure": 0.3
+      },
+      "formula": "0.30×potential + 0.40×capacity_gap + 0.30×crowding",
+      "result": 46.0
+    }
+  },
+  "agent_results": [
+    {
+      "agent_name": "DataGovernanceAgent",
+      "status": "success",
+      "summary": "治理 24 条样例文本，去除 1 条重复，保留 23 条。",
+      "metrics": {
+        "valid_post_count": 23,
+        "duplicate_count": 1,
+        "missing_field_count": 0,
+        "source_count": {
+          "dianping_demo": 6,
+          "douyin_demo": 6,
+          "qunar_demo": 5,
+          "xhs_demo": 6
+        },
+        "completeness_score": 100.0,
+        "behavior_signal_score": 80.5,
+        "behavior_growth": 107.5,
+        "ordered_behavior_windows": [
+          "W-5",
+          "W-4",
+          "W-3",
+          "W-2",
+          "W-1",
+          "W0"
+        ],
+        "normalized_posts": [
+          {
+            "id": "P001",
+            "platform": "xhs_demo",
+            "time_window": "W-5",
+            "text": "第一次看到建水古城的红墙和古井，好美，先收藏这份滇南慢生活。",
+            "likes": 128,
+            "saves": 46,
+            "comments": 12
+          },
+          {
+            "id": "P002",
+            "platform": "douyin_demo",
+            "time_window": "W-5",
+            "text": "米轨小火车穿过田野的画面太治愈，想去建水看看。",
+            "likes": 156,
+            "saves": 35,
+            "comments": 18
+          },
+          {
+            "id": "P003",
+            "platform": "dianping_demo",
+            "time_window": "W-5",
+            "text": "建水烧豆腐很有烟火气，古城慢生活值得种草。",
+            "likes": 92,
+            "saves": 31,
+            "comments": 9
+          },
+          {
+            "id": "P004",
+            "platform": "qunar_demo",
+            "time_window": "W-5",
+            "text": "滇南传统建筑和非遗小店很有特色，好美的周末灵感。",
+            "likes": 84,
+            "saves": 29,
+            "comments": 7
+          },
+          {
+            "id": "P005",
+            "platform": "xhs_demo",
+            "time_window": "W-4",
+            "text": "收藏了建水古城的古井地图，喜欢这种不赶时间的慢生活。",
+            "likes": 174,
+            "saves": 69,
+            "comments": 16
+          },
+          {
+            "id": "P006",
+            "platform": "douyin_demo",
+            "time_window": "W-4",
+            "text": "米轨小火车和红墙同框很惊喜，想去拍一组滇南旅行照片。",
+            "likes": 218,
+            "saves": 61,
+            "comments": 24
+          },
+          {
+            "id": "P007",
+            "platform": "dianping_demo",
+            "time_window": "W-4",
+            "text": "烧豆腐配古城夜色很舒服，这份非遗小吃清单先种草。",
+            "likes": 133,
+            "saves": 54,
+            "comments": 14
+          },
+          {
+            "id": "P008",
+            "platform": "qunar_demo",
+            "time_window": "W-4",
+            "text": "建水的滇南建筑细节很好看，收藏作为下一次周末旅行灵感。",
+            "likes": 119,
+            "saves": 48,
+            "comments": 11
+          },
+          {
+            "id": "P009",
+            "platform": "xhs_demo",
+            "time_window": "W-3",
+            "text": "想做一份建水古城两天攻略，周末走古井和烧豆腐路线。",
+            "likes": 246,
+            "saves": 103,
+            "comments": 31
+          },
+          {
+            "id": "P010",
+            "platform": "douyin_demo",
+            "time_window": "W-3",
+            "text": "米轨小火车怎么去，古城加团山村路线一天能走完吗？",
+            "likes": 271,
+            "saves": 96,
+            "comments": 45
+          },
+          {
+            "id": "P011",
+            "platform": "dianping_demo",
+            "time_window": "W-3",
+            "text": "求推荐建水烧豆腐和非遗体验攻略，安排几天比较舒服？",
+            "likes": 188,
+            "saves": 82,
+            "comments": 38
+          },
+          {
+            "id": "P012",
+            "platform": "qunar_demo",
+            "time_window": "W-3",
+            "text": "周末从昆明去建水怎么去更方便，想走古城慢生活路线。",
+            "likes": 161,
+            "saves": 73,
+            "comments": 29
+          },
+          {
+            "id": "P013",
+            "platform": "xhs_demo",
+            "time_window": "W-2",
+            "text": "建水三天攻略怎么排？古城、古井和米轨小火车都想去。",
+            "likes": 329,
+            "saves": 148,
+            "comments": 51
+          },
+          {
+            "id": "P014",
+            "platform": "douyin_demo",
+            "time_window": "W-2",
+            "text": "周末米轨小火车路线求推荐，想拍红墙和滇南传统建筑。",
+            "likes": 361,
+            "saves": 137,
+            "comments": 57
+          },
+          {
+            "id": "P015",
+            "platform": "dianping_demo",
+            "time_window": "W-2",
+            "text": "古城附近住宿价格怎么样，晚上吃烧豆腐是否方便？",
+            "likes": 231,
+            "saves": 109,
+            "comments": 63
+          },
+          {
+            "id": "P016",
+            "platform": "qunar_demo",
+            "time_window": "W-2",
+            "text": "昆明出发去建水几天合适，古城加周边村落路线值得安排。",
+            "likes": 204,
+            "saves": 98,
+            "comments": 42
+          },
+          {
+            "id": "P017",
+            "platform": "xhs_demo",
+            "time_window": "W-1",
+            "text": "准备预订建水古城外的住宿，价格合适还能避开核心区拥挤。",
+            "likes": 418,
+            "saves": 189,
+            "comments": 76
+          },
+          {
+            "id": "P018",
+            "platform": "douyin_demo",
+            "time_window": "W-1",
+            "text": "米轨小火车需要提前订票吗？期待按收藏的周末两天路线出发。",
+            "likes": 452,
+            "saves": 177,
+            "comments": 88
+          },
+          {
+            "id": "P019",
+            "platform": "dianping_demo",
+            "time_window": "W-1",
+            "text": "想订古城附近酒店，期待夜间烧豆腐体验，也关注旺季价格。",
+            "likes": 296,
+            "saves": 132,
+            "comments": 71
+          },
+          {
+            "id": "P020",
+            "platform": "qunar_demo",
+            "time_window": "W-1",
+            "text": "建水周末路线已确定，怎么去米轨小火车站最方便？",
+            "likes": 268,
+            "saves": 121,
+            "comments": 59
+          },
+          {
+            "id": "P021",
+            "platform": "xhs_demo",
+            "time_window": "W0",
+            "text": "已经预订建水三晚住宿，期待按古城、团山村、米轨小火车路线出发。",
+            "likes": 526,
+            "saves": 238,
+            "comments": 104
+          },
+          {
+            "id": "P022",
+            "platform": "douyin_demo",
+            "time_window": "W0",
+            "text": "周末小火车票已订，酒店价格还能接受，期待建水慢生活。",
+            "likes": 571,
+            "saves": 217,
+            "comments": 119
+          },
+          {
+            "id": "P023",
+            "platform": "dianping_demo",
+            "time_window": "W0",
+            "text": "预订了古城外围住宿，期待早上逛古井、晚上吃烧豆腐。",
+            "likes": 347,
+            "saves": 164,
+            "comments": 92
+          }
+        ],
+        "provenance_summary": {
+          "data_type": "synthetic_demo",
+          "observation_window": "W-5 至 W0（六个演示窗口）",
+          "input_post_count": 24,
+          "valid_post_count": 23,
+          "platform_count": 4,
+          "source_count": {
+            "dianping_demo": 6,
+            "douyin_demo": 6,
+            "qunar_demo": 5,
+            "xhs_demo": 6
+          },
+          "synthetic_only": true
+        },
+        "anomalies": [
+          {
+            "record": "P024",
+            "type": "DUPLICATE",
+            "detail": "ID 或规范化文本重复，已去重"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "data_type": "synthetic_demo",
+          "observation_window": "W-5 至 W0（六个演示窗口）",
+          "input_post_count": 24,
+          "valid_post_count": 23,
+          "platform_count": 4,
+          "source_count": {
+            "dianping_demo": 6,
+            "douyin_demo": 6,
+            "qunar_demo": 5,
+            "xhs_demo": 6
+          },
+          "synthetic_only": true
+        },
+        {
+          "behavior_change": {
+            "from": "W-5",
+            "to": "W0",
+            "early_average": 34.8,
+            "recent_average": 72.2,
+            "growth_percent": 107.5
+          }
+        }
+      ],
+      "confidence": 1.0,
+      "limitations": [
+        "仅验证合成数据的结构与内部一致性，未验证真实平台来源。",
+        "行为热度由 synthetic 指数的近期水平与相对增幅加权得到。"
+      ],
+      "input_data_type": "synthetic_demo",
+      "algorithm_version": "1.1.0"
+    },
+    {
+      "agent_name": "TextInsightAgent",
+      "status": "success",
+      "summary": "文本从审美种草逐步转向路线、住宿、价格与预订等可执行旅行意图。",
+      "metrics": {
+        "topic_frequency": {
+          "古城": 14,
+          "小火车": 9,
+          "烧豆腐": 7,
+          "慢生活": 5,
+          "古井": 5,
+          "滇南": 5,
+          "非遗": 3
+        },
+        "topic_by_window": {
+          "W-5": {
+            "慢生活": 2,
+            "古城": 2,
+            "古井": 1,
+            "滇南": 2,
+            "小火车": 1,
+            "烧豆腐": 1,
+            "非遗": 1
+          },
+          "W-4": {
+            "慢生活": 1,
+            "古城": 2,
+            "古井": 1,
+            "小火车": 1,
+            "滇南": 2,
+            "烧豆腐": 1,
+            "非遗": 1
+          },
+          "W-3": {
+            "古城": 3,
+            "古井": 1,
+            "烧豆腐": 2,
+            "小火车": 1,
+            "非遗": 1,
+            "慢生活": 1
+          },
+          "W-2": {
+            "古城": 3,
+            "小火车": 2,
+            "古井": 1,
+            "滇南": 1,
+            "烧豆腐": 1
+          },
+          "W-1": {
+            "古城": 2,
+            "小火车": 2,
+            "烧豆腐": 1
+          },
+          "W0": {
+            "古城": 2,
+            "小火车": 2,
+            "慢生活": 1,
+            "古井": 1,
+            "烧豆腐": 1
+          }
+        },
+        "intent_stage_distribution": {
+          "启发阶段": 10,
+          "计划阶段": 13,
+          "预订阶段": 7
+        },
+        "early_intent_average": 57.5,
+        "recent_intent_average": 90.9,
+        "narrative_growth": 83.4,
+        "intent_strength": 73.5,
+        "positive_signal_ratio": 82.6,
+        "risk_signal_ratio": 4.3,
+        "text_signal_score": 78.8
+      },
+      "evidence": [
+        {
+          "id": "P021",
+          "time_window": "W0",
+          "platform": "xhs_demo",
+          "text": "已经预订建水三晚住宿，期待按古城、团山村、米轨小火车路线出发。",
+          "intent_stage": [
+            "计划阶段",
+            "预订阶段"
+          ]
+        },
+        {
+          "id": "P022",
+          "time_window": "W0",
+          "platform": "douyin_demo",
+          "text": "周末小火车票已订，酒店价格还能接受，期待建水慢生活。",
+          "intent_stage": [
+            "计划阶段",
+            "预订阶段"
+          ]
+        },
+        {
+          "id": "P023",
+          "time_window": "W0",
+          "platform": "dianping_demo",
+          "text": "预订了古城外围住宿，期待早上逛古井、晚上吃烧豆腐。",
+          "intent_stage": [
+            "预订阶段"
+          ]
+        },
+        {
+          "id": "P018",
+          "time_window": "W-1",
+          "platform": "douyin_demo",
+          "text": "米轨小火车需要提前订票吗？期待按收藏的周末两天路线出发。",
+          "intent_stage": [
+            "启发阶段",
+            "计划阶段",
+            "预订阶段"
+          ]
+        },
+        {
+          "id": "P019",
+          "time_window": "W-1",
+          "platform": "dianping_demo",
+          "text": "想订古城附近酒店，期待夜间烧豆腐体验，也关注旺季价格。",
+          "intent_stage": [
+            "预订阶段"
+          ]
+        }
+      ],
+      "confidence": 0.82,
+      "limitations": [
+        "这是规则型语义 PoC；正式版本应接入语言模型，并以人工标注样本验证语义判断。"
+      ],
+      "input_data_type": "synthetic_demo",
+      "algorithm_version": "rules-1.1.0"
+    },
+    {
+      "agent_name": "VisionUnderstandingAgent",
+      "status": "success",
+      "summary": "核心视觉符号集中于 红墙, 古井, 滇南传统建筑。视觉饱和度尚未触发同质化警戒线。",
+      "metrics": {
+        "visual_symbol_frequency": {
+          "红墙": 10,
+          "古井": 6,
+          "滇南传统建筑": 4,
+          "米轨小火车": 3,
+          "古城街巷": 3,
+          "烧豆腐摊": 3,
+          "田园": 1
+        },
+        "top_visual_symbols": [
+          {
+            "symbol": "红墙",
+            "count": 10
+          },
+          {
+            "symbol": "古井",
+            "count": 6
+          },
+          {
+            "symbol": "滇南传统建筑",
+            "count": 4
+          },
+          {
+            "symbol": "米轨小火车",
+            "count": 3
+          },
+          {
+            "symbol": "古城街巷",
+            "count": 3
+          }
+        ],
+        "dominant_scene_types": [
+          {
+            "scene_type": "古城建筑",
+            "count": 3
+          },
+          {
+            "scene_type": "交通景观",
+            "count": 3
+          },
+          {
+            "scene_type": "古城街巷",
+            "count": 2
+          }
+        ],
+        "average_uniqueness": 85.6,
+        "average_replicability": 74.0,
+        "average_saturation": 39.3,
+        "symbol_coherence": 66.7,
+        "visual_homogeneity_penalty": 0.0,
+        "visual_signal_score": 77.0
+      },
+      "evidence": [
+        {
+          "visual_symbol": "红墙",
+          "frequency": 10
+        },
+        {
+          "visual_symbol": "古井",
+          "frequency": 6
+        },
+        {
+          "visual_symbol": "滇南传统建筑",
+          "frequency": 4
+        },
+        {
+          "visual_symbol": "米轨小火车",
+          "frequency": 3
+        },
+        {
+          "visual_symbol": "古城街巷",
+          "frequency": 3
+        }
+      ],
+      "confidence": 0.78,
+      "limitations": [
+        "本 PoC 只处理预提取视觉标签，不执行真实图片识别；正式版本可接入多模态模型，并用人工标注样本验证。"
+      ],
+      "input_data_type": "synthetic_demo",
+      "algorithm_version": "1.1.0"
+    },
+    {
+      "agent_name": "CarryingCapacityAgent",
+      "status": "success",
+      "summary": "可以小流量抢跑，但需优先补齐供给和分流能力。",
+      "metrics": {
+        "carrying_capacity_score": 68.0,
+        "bottlenecks": [
+          {
+            "metric": "accommodation_supply",
+            "label": "住宿供给",
+            "score": 62.0
+          },
+          {
+            "metric": "transport_accessibility",
+            "label": "交通可达性",
+            "score": 64.0
+          },
+          {
+            "metric": "price_stability",
+            "label": "价格与旺季稳定性",
+            "score": 65.0
+          }
+        ],
+        "strengths": [
+          {
+            "metric": "public_space_capacity",
+            "label": "公共空间容量",
+            "score": 78.0
+          },
+          {
+            "metric": "service_capacity",
+            "label": "旅游服务能力",
+            "score": 72.0
+          }
+        ],
+        "crowding_pressure": 32.0,
+        "overload_risk_score": 46.0,
+        "capacity_conflict": true,
+        "action_mapping": [
+          "扩展核心区外围住宿伙伴，建立旺季供给清单。",
+          "优化到达交通指引并设计古城外分流接驳。",
+          "监测住宿价格波动，设置异常涨价预警。"
+        ]
+      },
+      "evidence": [
+        {
+          "input_metric": "accommodation_supply",
+          "value": 62.0,
+          "weight": 0.25
+        },
+        {
+          "input_metric": "price_stability",
+          "value": 65.0,
+          "weight": 0.15
+        },
+        {
+          "input_metric": "transport_accessibility",
+          "value": 64.0,
+          "weight": 0.2
+        },
+        {
+          "input_metric": "public_space_capacity",
+          "value": 78.0,
+          "weight": 0.2
+        },
+        {
+          "input_metric": "service_capacity",
+          "value": 72.0,
+          "weight": 0.2
+        },
+        {
+          "input_metric": "crowding_pressure",
+          "value": 32.0,
+          "weight": null
+        }
+      ],
+      "confidence": 0.8,
+      "limitations": [
+        "承载指标是 synthetic 标准化分值，未接入实时房量、交通、价格或客诉数据。",
+        "过载风险用于规则压力测试，不代表真实风险概率。"
+      ],
+      "input_data_type": "synthetic_demo",
+      "algorithm_version": "1.1.0"
+    }
+  ],
+  "potential_score": 78.8,
+  "carrying_capacity_score": 68.0,
+  "overload_risk_score": 46.0,
+  "city_stage": "增长期",
+  "conflict_flags": [
+    {
+      "code": "HIGH_GROWTH_MEDIUM_CAPACITY",
+      "explanation": "增长信号较强，但承载力仅处于中等区间，应小流量介入。"
+    },
+    {
+      "code": "PRICE_STABILITY_WARNING",
+      "explanation": "价格与旺季稳定性偏弱，需要监测异常波动。"
+    },
+    {
+      "code": "TRANSPORT_BOTTLENECK",
+      "explanation": "交通可达性是当前承载短板之一，需要分流与接驳方案。"
+    }
+  ],
+  "scenario_analysis": [
+    {
+      "scenario_id": "conservative",
+      "scenario_name": "保守传播",
+      "adjusted_potential": 69.3,
+      "adjusted_carrying_pressure": 25.6,
+      "overload_risk": 41.3,
+      "recommendation": "保持小规模内容测试，优先验证信号稳定性。",
+      "disclaimer": "情景分析用于压力测试，不是对未来客流的真实预测。"
+    },
+    {
+      "scenario_id": "baseline",
+      "scenario_name": "基准",
+      "adjusted_potential": 78.8,
+      "adjusted_carrying_pressure": 32.0,
+      "overload_risk": 46.0,
+      "recommendation": "小流量抢跑，同步补齐住宿供给与分流能力。",
+      "disclaimer": "情景分析用于压力测试，不是对未来客流的真实预测。"
+    },
+    {
+      "scenario_id": "rapid_growth",
+      "scenario_name": "快速扩散",
+      "adjusted_potential": 88.3,
+      "adjusted_carrying_pressure": 46.5,
+      "overload_risk": 53.2,
+      "recommendation": "暂缓放大曝光，启动价格、交通与核心区拥挤预案。",
+      "disclaimer": "情景分析用于压力测试，不是对未来客流的真实预测。"
+    }
+  ],
+  "final_decision": "小流量抢跑，优先补齐供给和分流能力",
+  "recommended_actions": [
+    "扩展核心区外围住宿伙伴，建立旺季供给清单。",
+    "优化到达交通指引并设计古城外分流接驳。",
+    "监测住宿价格波动，设置异常涨价预警。",
+    "面向年轻女性和周末客群开展小流量内容测试。",
+    "按周复核路线查询、住宿意图和核心区拥挤反馈。"
+  ],
+  "evidence_chain": [
+    {
+      "step": 1,
+      "agent": "DataGovernanceAgent",
+      "finding": "23 条有效文本，行为信号 80.5"
+    },
+    {
+      "step": 2,
+      "agent": "TextInsightAgent",
+      "finding": "叙事由种草转向计划和预订，文本信号 78.8"
+    },
+    {
+      "step": 3,
+      "agent": "VisionUnderstandingAgent",
+      "finding": "核心符号为 红墙, 古井, 滇南传统建筑，视觉信号 77.0"
+    },
+    {
+      "step": 4,
+      "agent": "Supervisor",
+      "finding": "配置权重合成增长潜力 78.8，城市阶段为增长期"
+    },
+    {
+      "step": 5,
+      "agent": "CarryingCapacityAgent",
+      "finding": "承载力 68.0，过载风险 46.0；主要短板为 住宿供给, 交通可达性, 价格与旺季稳定性"
+    }
+  ],
+  "limitations": [
+    "全部输入均为 synthetic_demo，不代表真实平台抓取结果。",
+    "文本洞察使用配置化关键词规则，不包含真实语言模型。",
+    "视觉理解只聚合预提取标签，不执行真实图片识别。",
+    "分数、情景和回测仅验证工程流程，未验证预测准确率、泛化能力或商业有效性。",
+    "示例数据不构成真实城市预测。"
+  ]
+}

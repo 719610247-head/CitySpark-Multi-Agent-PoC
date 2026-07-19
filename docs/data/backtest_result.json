@@ -1,0 +1,93 @@
+{
+  "project": "CitySpark Multi-Agent Workflow PoC",
+  "version": "1.1.0",
+  "data_type": "synthetic_backtest_demo",
+  "disclaimer": "该部分仅验证历史回测接口、批量运行和评价流程是否可用。由于当前使用 synthetic_backtest_demo，该结果不能作为模型预测准确率、泛化能力或商业有效性的证据。",
+  "case_count": 6,
+  "successful_case_count": 6,
+  "stage_agreement": 66.7,
+  "potential_mae": 4.0,
+  "overload_level_agreement": 100.0,
+  "failed_cases": [],
+  "case_results": [
+    {
+      "case_id": "demo_city_01",
+      "data_type": "synthetic_backtest_demo",
+      "predicted_stage": "潜伏期",
+      "synthetic_observed_stage": "潜伏期",
+      "stage_match": true,
+      "predicted_potential": 36.5,
+      "synthetic_observed_potential": 38,
+      "absolute_potential_error": 1.5,
+      "predicted_overload_level": "低",
+      "synthetic_observed_overload_level": "低",
+      "overload_level_match": true
+    },
+    {
+      "case_id": "demo_city_02",
+      "data_type": "synthetic_backtest_demo",
+      "predicted_stage": "增长期",
+      "synthetic_observed_stage": "萌芽期",
+      "stage_match": false,
+      "predicted_potential": 67.1,
+      "synthetic_observed_potential": 62,
+      "absolute_potential_error": 5.1,
+      "predicted_overload_level": "低",
+      "synthetic_observed_overload_level": "低",
+      "overload_level_match": true
+    },
+    {
+      "case_id": "demo_city_03",
+      "data_type": "synthetic_backtest_demo",
+      "predicted_stage": "增长期",
+      "synthetic_observed_stage": "增长期",
+      "stage_match": true,
+      "predicted_potential": 77.6,
+      "synthetic_observed_potential": 76,
+      "absolute_potential_error": 1.6,
+      "predicted_overload_level": "中",
+      "synthetic_observed_overload_level": "中",
+      "overload_level_match": true
+    },
+    {
+      "case_id": "demo_city_04",
+      "data_type": "synthetic_backtest_demo",
+      "predicted_stage": "增长期",
+      "synthetic_observed_stage": "快速扩散期",
+      "stage_match": false,
+      "predicted_potential": 80.5,
+      "synthetic_observed_potential": 88,
+      "absolute_potential_error": 7.5,
+      "predicted_overload_level": "中",
+      "synthetic_observed_overload_level": "中",
+      "overload_level_match": true
+    },
+    {
+      "case_id": "demo_city_05",
+      "data_type": "synthetic_backtest_demo",
+      "predicted_stage": "增长期",
+      "synthetic_observed_stage": "增长期",
+      "stage_match": true,
+      "predicted_potential": 73.8,
+      "synthetic_observed_potential": 79,
+      "absolute_potential_error": 5.2,
+      "predicted_overload_level": "高",
+      "synthetic_observed_overload_level": "高",
+      "overload_level_match": true
+    },
+    {
+      "case_id": "demo_city_06",
+      "data_type": "synthetic_backtest_demo",
+      "predicted_stage": "增长期",
+      "synthetic_observed_stage": "增长期",
+      "stage_match": true,
+      "predicted_potential": 76.9,
+      "synthetic_observed_potential": 74,
+      "absolute_potential_error": 2.9,
+      "predicted_overload_level": "低",
+      "synthetic_observed_overload_level": "低",
+      "overload_level_match": true
+    }
+  ],
+  "interpretation": "指标只说明 synthetic 案例上的批量接口与评价代码可以运行，不得表述为真实预测准确率。"
+}

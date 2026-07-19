@@ -1,0 +1,204 @@
+{
+  "data_type": "synthetic_backtest_demo",
+  "disclaimer": "以下匿名案例均为人工构造，仅验证历史回测接口、批量运行和评价流程是否可用；不能作为模型预测准确率、泛化能力或商业有效性的证据。",
+  "cases": [
+    {
+      "case_id": "demo_city_01",
+      "synthetic_observed_stage": "潜伏期",
+      "synthetic_observed_overload_level": "低",
+      "synthetic_observed_potential": 38,
+      "disclaimer": "synthetic_backtest_demo 匿名演示案例，不对应真实城市。",
+      "input": {
+        "metadata": {
+          "city": "demo_city_01",
+          "run_id": "backtest-demo-city-01",
+          "observation_window": "W-5 至 W0",
+          "data_type": "synthetic_backtest_demo",
+          "disclaimer": "匿名合成回测案例，不对应真实城市或平台数据。"
+        },
+        "posts": [
+          {"id": "C01P1", "platform": "xhs_demo", "time_window": "W-5", "text": "老街日常记录，游客讨论仍少。", "likes": 20, "saves": 4, "comments": 2},
+          {"id": "C01P2", "platform": "douyin_demo", "time_window": "W-4", "text": "地方早餐随手拍，尚未形成旅行话题。", "likes": 24, "saves": 5, "comments": 3},
+          {"id": "C01P3", "platform": "xhs_demo", "time_window": "W-3", "text": "街区建筑记录，讨论集中在本地生活。", "likes": 28, "saves": 6, "comments": 3},
+          {"id": "C01P4", "platform": "douyin_demo", "time_window": "W-2", "text": "传统市集短片，外地出行意图较弱。", "likes": 31, "saves": 7, "comments": 4},
+          {"id": "C01P5", "platform": "xhs_demo", "time_window": "W-1", "text": "本地手艺片段，内容传播仍处早期。", "likes": 35, "saves": 8, "comments": 4},
+          {"id": "C01P6", "platform": "douyin_demo", "time_window": "W0", "text": "老建筑光影记录，尚无明确出行计划。", "likes": 38, "saves": 9, "comments": 5}
+        ],
+        "visual_features": [
+          {"id": "C01V1", "time_window": "W-4", "scene_type": "老街", "visual_symbols": ["砖墙", "市集", "街巷"], "uniqueness_score": 55, "replicability_score": 50, "saturation_score": 22},
+          {"id": "C01V2", "time_window": "W-2", "scene_type": "本地生活", "visual_symbols": ["市集", "早餐", "街巷"], "uniqueness_score": 57, "replicability_score": 52, "saturation_score": 24},
+          {"id": "C01V3", "time_window": "W0", "scene_type": "建筑", "visual_symbols": ["砖墙", "街巷", "屋檐"], "uniqueness_score": 58, "replicability_score": 54, "saturation_score": 25}
+        ],
+        "behavior_signals": [
+          {"time_window": "W-5", "search_index": 28, "collection_index": 25, "route_query_index": 22, "accommodation_intent_index": 23, "booking_intent_index": 22},
+          {"time_window": "W-4", "search_index": 30, "collection_index": 27, "route_query_index": 23, "accommodation_intent_index": 24, "booking_intent_index": 23},
+          {"time_window": "W-3", "search_index": 32, "collection_index": 29, "route_query_index": 25, "accommodation_intent_index": 25, "booking_intent_index": 24},
+          {"time_window": "W-2", "search_index": 35, "collection_index": 31, "route_query_index": 27, "accommodation_intent_index": 27, "booking_intent_index": 25},
+          {"time_window": "W-1", "search_index": 38, "collection_index": 34, "route_query_index": 29, "accommodation_intent_index": 29, "booking_intent_index": 27},
+          {"time_window": "W0", "search_index": 41, "collection_index": 37, "route_query_index": 32, "accommodation_intent_index": 32, "booking_intent_index": 29}
+        ],
+        "carrying_metrics": {"accommodation_supply": 78, "price_stability": 76, "transport_accessibility": 72, "public_space_capacity": 79, "service_capacity": 74, "crowding_pressure": 20}
+      }
+    },
+    {
+      "case_id": "demo_city_02",
+      "synthetic_observed_stage": "萌芽期",
+      "synthetic_observed_overload_level": "低",
+      "synthetic_observed_potential": 62,
+      "disclaimer": "synthetic_backtest_demo 匿名演示案例，不对应真实城市。",
+      "input": {
+        "metadata": {"city": "demo_city_02", "run_id": "backtest-demo-city-02", "observation_window": "W-5 至 W0", "data_type": "synthetic_backtest_demo", "disclaimer": "匿名合成回测案例，不对应真实城市或平台数据。"},
+        "posts": [
+          {"id": "C02P1", "platform": "xhs_demo", "time_window": "W-5", "text": "古城街景好美，先收藏。", "likes": 48, "saves": 17, "comments": 5},
+          {"id": "C02P2", "platform": "douyin_demo", "time_window": "W-4", "text": "慢生活短片很治愈，想去看看。", "likes": 55, "saves": 20, "comments": 7},
+          {"id": "C02P3", "platform": "xhs_demo", "time_window": "W-3", "text": "非遗小店值得种草。", "likes": 61, "saves": 24, "comments": 8},
+          {"id": "C02P4", "platform": "douyin_demo", "time_window": "W-2", "text": "周末路线怎么安排更舒服？", "likes": 73, "saves": 30, "comments": 12},
+          {"id": "C02P5", "platform": "xhs_demo", "time_window": "W-1", "text": "求两天攻略和交通路线。", "likes": 82, "saves": 37, "comments": 15},
+          {"id": "C02P6", "platform": "qunar_demo", "time_window": "W0", "text": "周末怎么去，安排几天合适？", "likes": 91, "saves": 42, "comments": 18}
+        ],
+        "visual_features": [
+          {"id": "C02V1", "time_window": "W-4", "scene_type": "古城建筑", "visual_symbols": ["古城", "屋檐", "街巷"], "uniqueness_score": 68, "replicability_score": 64, "saturation_score": 31},
+          {"id": "C02V2", "time_window": "W-2", "scene_type": "非遗", "visual_symbols": ["古城", "手作", "街巷"], "uniqueness_score": 72, "replicability_score": 67, "saturation_score": 34},
+          {"id": "C02V3", "time_window": "W0", "scene_type": "慢生活", "visual_symbols": ["古城", "茶馆", "街巷"], "uniqueness_score": 70, "replicability_score": 69, "saturation_score": 36}
+        ],
+        "behavior_signals": [
+          {"time_window": "W-5", "search_index": 38, "collection_index": 35, "route_query_index": 28, "accommodation_intent_index": 26, "booking_intent_index": 23},
+          {"time_window": "W-4", "search_index": 43, "collection_index": 39, "route_query_index": 32, "accommodation_intent_index": 29, "booking_intent_index": 25},
+          {"time_window": "W-3", "search_index": 47, "collection_index": 44, "route_query_index": 37, "accommodation_intent_index": 33, "booking_intent_index": 28},
+          {"time_window": "W-2", "search_index": 52, "collection_index": 49, "route_query_index": 42, "accommodation_intent_index": 37, "booking_intent_index": 32},
+          {"time_window": "W-1", "search_index": 58, "collection_index": 54, "route_query_index": 48, "accommodation_intent_index": 42, "booking_intent_index": 36},
+          {"time_window": "W0", "search_index": 64, "collection_index": 59, "route_query_index": 54, "accommodation_intent_index": 47, "booking_intent_index": 41}
+        ],
+        "carrying_metrics": {"accommodation_supply": 70, "price_stability": 71, "transport_accessibility": 69, "public_space_capacity": 76, "service_capacity": 73, "crowding_pressure": 28}
+      }
+    },
+    {
+      "case_id": "demo_city_03",
+      "synthetic_observed_stage": "增长期",
+      "synthetic_observed_overload_level": "中",
+      "synthetic_observed_potential": 76,
+      "disclaimer": "synthetic_backtest_demo 匿名演示案例，不对应真实城市。",
+      "input": {
+        "metadata": {"city": "demo_city_03", "run_id": "backtest-demo-city-03", "observation_window": "W-5 至 W0", "data_type": "synthetic_backtest_demo", "disclaimer": "匿名合成回测案例，不对应真实城市或平台数据。"},
+        "posts": [
+          {"id": "C03P1", "platform": "xhs_demo", "time_window": "W-5", "text": "古城慢生活好美，先收藏。", "likes": 91, "saves": 34, "comments": 10},
+          {"id": "C03P2", "platform": "douyin_demo", "time_window": "W-4", "text": "非遗小吃很惊喜，想去。", "likes": 112, "saves": 41, "comments": 13},
+          {"id": "C03P3", "platform": "xhs_demo", "time_window": "W-3", "text": "古城路线值得收藏。", "likes": 135, "saves": 52, "comments": 18},
+          {"id": "C03P4", "platform": "qunar_demo", "time_window": "W-2", "text": "周末两天攻略怎么走？", "likes": 151, "saves": 63, "comments": 23},
+          {"id": "C03P5", "platform": "xhs_demo", "time_window": "W-1", "text": "准备预订古城外住宿，关注价格。", "likes": 183, "saves": 78, "comments": 31},
+          {"id": "C03P6", "platform": "douyin_demo", "time_window": "W0", "text": "车票和酒店已经预订，期待周末出发。", "likes": 217, "saves": 91, "comments": 39}
+        ],
+        "visual_features": [
+          {"id": "C03V1", "time_window": "W-4", "scene_type": "古城建筑", "visual_symbols": ["红墙", "古井", "街巷"], "uniqueness_score": 82, "replicability_score": 72, "saturation_score": 39},
+          {"id": "C03V2", "time_window": "W-2", "scene_type": "交通景观", "visual_symbols": ["红墙", "小火车", "街巷"], "uniqueness_score": 84, "replicability_score": 74, "saturation_score": 42},
+          {"id": "C03V3", "time_window": "W0", "scene_type": "地方美食", "visual_symbols": ["红墙", "小吃摊", "街巷"], "uniqueness_score": 80, "replicability_score": 76, "saturation_score": 45}
+        ],
+        "behavior_signals": [
+          {"time_window": "W-5", "search_index": 48, "collection_index": 41, "route_query_index": 31, "accommodation_intent_index": 29, "booking_intent_index": 25},
+          {"time_window": "W-4", "search_index": 54, "collection_index": 47, "route_query_index": 37, "accommodation_intent_index": 34, "booking_intent_index": 29},
+          {"time_window": "W-3", "search_index": 61, "collection_index": 54, "route_query_index": 44, "accommodation_intent_index": 40, "booking_intent_index": 34},
+          {"time_window": "W-2", "search_index": 68, "collection_index": 61, "route_query_index": 51, "accommodation_intent_index": 47, "booking_intent_index": 40},
+          {"time_window": "W-1", "search_index": 76, "collection_index": 69, "route_query_index": 59, "accommodation_intent_index": 55, "booking_intent_index": 48},
+          {"time_window": "W0", "search_index": 83, "collection_index": 76, "route_query_index": 67, "accommodation_intent_index": 62, "booking_intent_index": 55}
+        ],
+        "carrying_metrics": {"accommodation_supply": 63, "price_stability": 66, "transport_accessibility": 65, "public_space_capacity": 77, "service_capacity": 70, "crowding_pressure": 36}
+      }
+    },
+    {
+      "case_id": "demo_city_04",
+      "synthetic_observed_stage": "快速扩散期",
+      "synthetic_observed_overload_level": "中",
+      "synthetic_observed_potential": 88,
+      "disclaimer": "synthetic_backtest_demo 匿名演示案例，不对应真实城市。",
+      "input": {
+        "metadata": {"city": "demo_city_04", "run_id": "backtest-demo-city-04", "observation_window": "W-5 至 W0", "data_type": "synthetic_backtest_demo", "disclaimer": "匿名合成回测案例，不对应真实城市或平台数据。"},
+        "posts": [
+          {"id": "C04P1", "platform": "xhs_demo", "time_window": "W-5", "text": "古城好美，想去并收藏攻略。", "likes": 180, "saves": 77, "comments": 24},
+          {"id": "C04P2", "platform": "douyin_demo", "time_window": "W-4", "text": "周末路线值得推荐。", "likes": 231, "saves": 93, "comments": 31},
+          {"id": "C04P3", "platform": "qunar_demo", "time_window": "W-3", "text": "三天攻略和住宿价格都在查。", "likes": 276, "saves": 118, "comments": 42},
+          {"id": "C04P4", "platform": "xhs_demo", "time_window": "W-2", "text": "酒店已经预订，期待出发。", "likes": 338, "saves": 147, "comments": 57},
+          {"id": "C04P5", "platform": "douyin_demo", "time_window": "W-1", "text": "车票已订，周末路线确定。", "likes": 415, "saves": 183, "comments": 71},
+          {"id": "C04P6", "platform": "qunar_demo", "time_window": "W0", "text": "预订住宿后仍担心排队和涨价。", "likes": 502, "saves": 214, "comments": 96}
+        ],
+        "visual_features": [
+          {"id": "C04V1", "time_window": "W-4", "scene_type": "地标建筑", "visual_symbols": ["地标", "街巷", "夜景"], "uniqueness_score": 91, "replicability_score": 86, "saturation_score": 58},
+          {"id": "C04V2", "time_window": "W-2", "scene_type": "特色交通", "visual_symbols": ["地标", "列车", "夜景"], "uniqueness_score": 93, "replicability_score": 88, "saturation_score": 62},
+          {"id": "C04V3", "time_window": "W0", "scene_type": "夜间消费", "visual_symbols": ["地标", "市集", "夜景"], "uniqueness_score": 90, "replicability_score": 90, "saturation_score": 66}
+        ],
+        "behavior_signals": [
+          {"time_window": "W-5", "search_index": 56, "collection_index": 50, "route_query_index": 45, "accommodation_intent_index": 42, "booking_intent_index": 38},
+          {"time_window": "W-4", "search_index": 65, "collection_index": 59, "route_query_index": 54, "accommodation_intent_index": 50, "booking_intent_index": 46},
+          {"time_window": "W-3", "search_index": 73, "collection_index": 67, "route_query_index": 63, "accommodation_intent_index": 59, "booking_intent_index": 55},
+          {"time_window": "W-2", "search_index": 82, "collection_index": 76, "route_query_index": 72, "accommodation_intent_index": 68, "booking_intent_index": 64},
+          {"time_window": "W-1", "search_index": 90, "collection_index": 85, "route_query_index": 81, "accommodation_intent_index": 77, "booking_intent_index": 73},
+          {"time_window": "W0", "search_index": 96, "collection_index": 92, "route_query_index": 88, "accommodation_intent_index": 85, "booking_intent_index": 82}
+        ],
+        "carrying_metrics": {"accommodation_supply": 70, "price_stability": 66, "transport_accessibility": 69, "public_space_capacity": 78, "service_capacity": 73, "crowding_pressure": 50}
+      }
+    },
+    {
+      "case_id": "demo_city_05",
+      "synthetic_observed_stage": "增长期",
+      "synthetic_observed_overload_level": "高",
+      "synthetic_observed_potential": 79,
+      "disclaimer": "synthetic_backtest_demo 匿名演示案例，不对应真实城市。",
+      "input": {
+        "metadata": {"city": "demo_city_05", "run_id": "backtest-demo-city-05", "observation_window": "W-5 至 W0", "data_type": "synthetic_backtest_demo", "disclaimer": "匿名合成回测案例，不对应真实城市或平台数据。"},
+        "posts": [
+          {"id": "C05P1", "platform": "xhs_demo", "time_window": "W-5", "text": "老城好美，先收藏。", "likes": 103, "saves": 44, "comments": 15},
+          {"id": "C05P2", "platform": "douyin_demo", "time_window": "W-4", "text": "非遗市集很惊喜，想去。", "likes": 128, "saves": 52, "comments": 19},
+          {"id": "C05P3", "platform": "xhs_demo", "time_window": "W-3", "text": "周末攻略和路线已收藏。", "likes": 156, "saves": 66, "comments": 25},
+          {"id": "C05P4", "platform": "qunar_demo", "time_window": "W-2", "text": "住宿价格上涨，仍准备预订。", "likes": 191, "saves": 81, "comments": 37},
+          {"id": "C05P5", "platform": "xhs_demo", "time_window": "W-1", "text": "酒店订不到，交通也不方便。", "likes": 234, "saves": 97, "comments": 53},
+          {"id": "C05P6", "platform": "douyin_demo", "time_window": "W0", "text": "车票已订，但担心排队和拥挤。", "likes": 289, "saves": 116, "comments": 68}
+        ],
+        "visual_features": [
+          {"id": "C05V1", "time_window": "W-4", "scene_type": "老城", "visual_symbols": ["城门", "市集", "街巷"], "uniqueness_score": 84, "replicability_score": 80, "saturation_score": 56},
+          {"id": "C05V2", "time_window": "W-2", "scene_type": "市集", "visual_symbols": ["城门", "摊位", "街巷"], "uniqueness_score": 86, "replicability_score": 82, "saturation_score": 61},
+          {"id": "C05V3", "time_window": "W0", "scene_type": "老城", "visual_symbols": ["城门", "人群", "街巷"], "uniqueness_score": 82, "replicability_score": 85, "saturation_score": 68}
+        ],
+        "behavior_signals": [
+          {"time_window": "W-5", "search_index": 50, "collection_index": 44, "route_query_index": 36, "accommodation_intent_index": 33, "booking_intent_index": 29},
+          {"time_window": "W-4", "search_index": 58, "collection_index": 52, "route_query_index": 43, "accommodation_intent_index": 40, "booking_intent_index": 35},
+          {"time_window": "W-3", "search_index": 66, "collection_index": 60, "route_query_index": 51, "accommodation_intent_index": 47, "booking_intent_index": 42},
+          {"time_window": "W-2", "search_index": 75, "collection_index": 68, "route_query_index": 60, "accommodation_intent_index": 56, "booking_intent_index": 50},
+          {"time_window": "W-1", "search_index": 84, "collection_index": 77, "route_query_index": 69, "accommodation_intent_index": 65, "booking_intent_index": 59},
+          {"time_window": "W0", "search_index": 92, "collection_index": 86, "route_query_index": 78, "accommodation_intent_index": 74, "booking_intent_index": 68}
+        ],
+        "carrying_metrics": {"accommodation_supply": 49, "price_stability": 45, "transport_accessibility": 52, "public_space_capacity": 61, "service_capacity": 58, "crowding_pressure": 68}
+      }
+    },
+    {
+      "case_id": "demo_city_06",
+      "synthetic_observed_stage": "增长期",
+      "synthetic_observed_overload_level": "低",
+      "synthetic_observed_potential": 74,
+      "disclaimer": "synthetic_backtest_demo 匿名演示案例，不对应真实城市。",
+      "input": {
+        "metadata": {"city": "demo_city_06", "run_id": "backtest-demo-city-06", "observation_window": "W-5 至 W0", "data_type": "synthetic_backtest_demo", "disclaimer": "匿名合成回测案例，不对应真实城市或平台数据。"},
+        "posts": [
+          {"id": "C06P1", "platform": "xhs_demo", "time_window": "W-5", "text": "古城建筑好美，先收藏。", "likes": 76, "saves": 29, "comments": 8},
+          {"id": "C06P2", "platform": "douyin_demo", "time_window": "W-4", "text": "慢生活很治愈，值得种草。", "likes": 89, "saves": 34, "comments": 10},
+          {"id": "C06P3", "platform": "xhs_demo", "time_window": "W-3", "text": "周末路线和两天攻略已收藏。", "likes": 108, "saves": 43, "comments": 14},
+          {"id": "C06P4", "platform": "qunar_demo", "time_window": "W-2", "text": "怎么去古城，住宿价格稳定吗？", "likes": 126, "saves": 51, "comments": 18},
+          {"id": "C06P5", "platform": "xhs_demo", "time_window": "W-1", "text": "酒店已经预订，期待出发。", "likes": 149, "saves": 62, "comments": 22},
+          {"id": "C06P6", "platform": "douyin_demo", "time_window": "W0", "text": "车票已订，周末路线很方便。", "likes": 177, "saves": 74, "comments": 27}
+        ],
+        "visual_features": [
+          {"id": "C06V1", "time_window": "W-4", "scene_type": "古城", "visual_symbols": ["城墙", "古树", "街巷"], "uniqueness_score": 78, "replicability_score": 70, "saturation_score": 32},
+          {"id": "C06V2", "time_window": "W-2", "scene_type": "慢生活", "visual_symbols": ["城墙", "茶馆", "街巷"], "uniqueness_score": 80, "replicability_score": 72, "saturation_score": 35},
+          {"id": "C06V3", "time_window": "W0", "scene_type": "古城", "visual_symbols": ["城墙", "屋檐", "街巷"], "uniqueness_score": 79, "replicability_score": 74, "saturation_score": 38}
+        ],
+        "behavior_signals": [
+          {"time_window": "W-5", "search_index": 44, "collection_index": 39, "route_query_index": 31, "accommodation_intent_index": 30, "booking_intent_index": 27},
+          {"time_window": "W-4", "search_index": 50, "collection_index": 45, "route_query_index": 37, "accommodation_intent_index": 35, "booking_intent_index": 31},
+          {"time_window": "W-3", "search_index": 57, "collection_index": 52, "route_query_index": 44, "accommodation_intent_index": 41, "booking_intent_index": 36},
+          {"time_window": "W-2", "search_index": 64, "collection_index": 59, "route_query_index": 51, "accommodation_intent_index": 48, "booking_intent_index": 42},
+          {"time_window": "W-1", "search_index": 71, "collection_index": 66, "route_query_index": 59, "accommodation_intent_index": 55, "booking_intent_index": 49},
+          {"time_window": "W0", "search_index": 79, "collection_index": 73, "route_query_index": 67, "accommodation_intent_index": 63, "booking_intent_index": 56}
+        ],
+        "carrying_metrics": {"accommodation_supply": 79, "price_stability": 80, "transport_accessibility": 77, "public_space_capacity": 84, "service_capacity": 81, "crowding_pressure": 24}
+      }
+    }
+  ]
+}
